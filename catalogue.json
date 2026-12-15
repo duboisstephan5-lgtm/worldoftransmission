@@ -1,7 +1,7 @@
 {
   "site": {
-    "name": "Trèfle.Minotaure",
-    "url": "https://duboisstephan5-lgtm.github.io/trefleminotaure",
+    "name": "World of Transmission",
+    "url": "https://worldoftransmission.org",
     "description": "Paroles, guide pédagogique & ressources musicales — FR · ES · EN",
     "convention_fichiers": "Chaque dossier de chanson DOIT contenir exactement : index.html, chanter.html, pedagogique.html, tablatures_fr.html, tablatures_en.html, tablatures_es.html. Si une tablature n'est pas disponible, utiliser une copie de tablatures-indisponible_XX.html renommee selon la langue."
   },
@@ -25,11 +25,19 @@
       "album": "Single",
       "config": "duo",
       "themes": [
+        "attentats",
+        "idées suicidaires",
+        "syndrome du survivant",
         "11 septembre",
         "SSPT",
         "culpabilité du survivant"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque les attentats, le syndrome du survivant et les idées suicidaires.",
+        "en": "Deals with terrorist attacks, survivor's syndrome and suicidal thoughts.",
+        "es": "Evoca los atentados, el síndrome del superviviente y las ideas suicidas."
+      }
     },
     {
       "id": "001",
@@ -49,8 +57,18 @@
       "duree": "A COMPLETER",
       "album": "A COMPLETER",
       "config": "A COMPLETER",
-      "themes": [],
-      "sensible": false
+      "themes": [
+        "précarité",
+        "sans-abrisme",
+        "jeunes en difficulté",
+        "prédateur sexuel"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la précarité, la vie à la rue, les jeunes en difficulté et la menace des prédateurs sexuels.",
+        "en": "Deals with poverty, homelessness, young people in difficulty and the threat of sexual predators.",
+        "es": "Evoca la precariedad, la vida en la calle, los jóvenes en dificultad y la amenaza de los depredadores sexuales."
+      }
     },
     {
       "id": "002",
@@ -70,8 +88,17 @@
       "duree": "A COMPLETER",
       "album": "A COMPLETER",
       "config": "A COMPLETER",
-      "themes": [],
-      "sensible": true
+      "themes": [
+        "LGBTQ+",
+        "amour interdit",
+        "répression"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde l'amour entre personnes LGBTQ+ et la répression qu'il subit.",
+        "en": "Deals with LGBTQ+ love and the repression it faces.",
+        "es": "Aborda el amor entre personas LGBTQ+ y la represión que sufre."
+      }
     },
     {
       "id": "003",
@@ -96,7 +123,12 @@
         "violence conjugale",
         "idées suicidaires"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde l'inceste, la violence conjugale et les idées suicidaires.",
+        "en": "Deals with incest, domestic violence and suicidal thoughts.",
+        "es": "Aborda el incesto, la violencia conyugal y las ideas suicidas."
+      }
     },
     {
       "id": "004",
@@ -117,9 +149,15 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "amour dévastateur",
         "addiction"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde l'addiction et un amour dévastateur.",
+        "en": "Deals with addiction and a devastating love.",
+        "es": "Aborda la adicción y un amor devastador."
+      }
     },
     {
       "id": "005",
@@ -133,7 +171,7 @@
         "en": "",
         "es": ""
       },
-      "dossier": "005 l amour...pas la guerre",
+      "dossier": "005 l amour pas la guerre",
       "style": "A COMPLETER",
       "bpm": null,
       "duree": "A COMPLETER",
@@ -141,9 +179,15 @@
       "config": "A COMPLETER",
       "themes": [
         "guerre",
+        "appât du gain",
         "paix"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la guerre et l'appât du gain au détriment de la vie humaine.",
+        "en": "Deals with war and greed at the expense of human life.",
+        "es": "Evoca la guerra y la codicia en detrimento de la vida humana."
+      }
     },
     {
       "id": "006",
@@ -164,12 +208,17 @@
       "album": "Album 05 — Démons",
       "config": "minotaure_solo",
       "themes": [
+        "euthanasie",
         "abandon animal",
         "fidélité",
-        "fin de vie",
-        "euthanasie"
+        "fin de vie"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque l'abandon d'un animal et l'euthanasie.",
+        "en": "Deals with animal abandonment and euthanasia.",
+        "es": "Evoca el abandono de un animal y la eutanasia."
+      }
     },
     {
       "id": "007",
@@ -216,9 +265,15 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "harcèlement",
         "violence scolaire"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde le harcèlement et la violence scolaire.",
+        "en": "Deals with bullying and school violence.",
+        "es": "Aborda el acoso y la violencia escolar."
+      }
     },
     {
       "id": "009",
@@ -327,8 +382,15 @@
       "duree": "A COMPLETER",
       "album": "A COMPLETER",
       "config": "A COMPLETER",
-      "themes": [],
-      "sensible": false
+      "themes": [
+        "feux de forêt"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque les feux de forêt et leurs conséquences dévastatrices.",
+        "en": "Deals with forest fires and their devastating consequences.",
+        "es": "Evoca los incendios forestales y sus consecuencias devastadoras."
+      }
     },
     {
       "id": "014",
@@ -349,9 +411,15 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "conflit entre générations",
         "choc des générations"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde les conflits entre générations.",
+        "en": "Deals with conflict between generations.",
+        "es": "Aborda los conflictos entre generaciones."
+      }
     },
     {
       "id": "015",
@@ -371,8 +439,16 @@
       "duree": "A COMPLETER",
       "album": "A COMPLETER",
       "config": "A COMPLETER",
-      "themes": [],
-      "sensible": false
+      "themes": [
+        "guerre",
+        "Ukraine"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la guerre en Ukraine.",
+        "en": "Deals with the war in Ukraine.",
+        "es": "Evoca la guerra en Ucrania."
+      }
     },
     {
       "id": "016",
@@ -393,11 +469,19 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "exclusion",
+        "sans-abrisme",
+        "erreur judiciaire",
         "solitude",
         "précarité",
         "injustice sociale"
       ],
-      "sensible": false
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque l'exclusion, la vie à la rue, la précarité et l'erreur judiciaire.",
+        "en": "Deals with exclusion, homelessness, poverty and miscarriage of justice.",
+        "es": "Evoca la exclusión, la vida en la calle, la precariedad y el error judicial."
+      }
     },
     {
       "id": "017",
@@ -418,11 +502,19 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "Daech",
+        "droits des femmes",
+        "scolarité des filles",
         "Afghanistan",
         "éducation",
         "liberté"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque Daech, la condition des femmes afghanes et la privation de leur droit à l'école.",
+        "en": "Deals with ISIS, the plight of Afghan women and the denial of their right to education.",
+        "es": "Evoca el Estado Islámico, la situación de las mujeres afganas y la privación de su derecho a la escuela."
+      }
     },
     {
       "id": "018",
@@ -487,11 +579,19 @@
         "es": ""
       },
       "themes": [
+        "exclusion",
+        "harcèlement",
+        "violences policières",
         "amour fou",
         "dérive sociale"
       ],
       "sensible": true,
-      "dossier": "020 bonnie and Clyde - Les enfants du systéme (version blues-rock)"
+      "dossier": "020 bonnie and Clyde - Les enfants du systéme (version blues-rock)",
+      "avertissement": {
+        "fr": "Aborde l'exclusion, le harcèlement et les violences policières.",
+        "en": "Deals with exclusion, harassment and police violence.",
+        "es": "Aborda la exclusión, el acoso y la violencia policial."
+      }
     },
     {
       "id": "020bis",
@@ -512,10 +612,18 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "exclusion",
+        "harcèlement",
+        "violences policières",
         "amour fou",
         "dérive sociale"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde l'exclusion, le harcèlement et les violences policières.",
+        "en": "Deals with exclusion, harassment and police violence.",
+        "es": "Aborda la exclusión, el acoso y la violencia policial."
+      }
     },
     {
       "id": "021",
@@ -537,12 +645,19 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "syndrome du survivant",
+        "cicatrices de la vie",
         "attentat de Madrid",
         "terrorisme",
         "deuil collectif",
         "traumatisme du survivant"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque les attentats, le syndrome du survivant et les cicatrices qu'ils laissent pour la vie.",
+        "en": "Deals with terrorist attacks, survivor's syndrome and the lifelong scars they leave.",
+        "es": "Evoca los atentados, el síndrome del superviviente y las cicatrices que dejan para toda la vida."
+      }
     },
     {
       "id": "022",
@@ -563,13 +678,19 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "précarité",
         "sans-abrisme",
         "administration",
         "exclusion sociale",
         "humour noir"
       ],
-      "sensible": false,
-      "humour_noir": true
+      "sensible": true,
+      "humour_noir": true,
+      "avertissement": {
+        "fr": "Évoque la précarité et la vie à la rue, sur le ton de l'humour noir.",
+        "en": "Deals with poverty and homelessness, with dark humour.",
+        "es": "Evoca la precariedad y la vida en la calle, con humor negro."
+      }
     },
     {
       "id": "023",
@@ -590,12 +711,19 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "drogue",
+        "cartels",
         "violence des gangs",
         "Jamaïque",
         "résistance",
         "deuil"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde la drogue, les cartels et la violence des gangs.",
+        "en": "Deals with drugs, cartels and gang violence.",
+        "es": "Aborda la droga, los cárteles y la violencia de las pandillas."
+      }
     },
     {
       "id": "024",
@@ -616,12 +744,19 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [
+        "attentats",
+        "syndrome du survivant",
+        "oubli des victimes",
         "violence de masse",
         "traumatisme",
-        "oubli des victimes",
         "survie"
       ],
-      "sensible": true
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque les attentats, le syndrome du survivant et l'oubli des victimes.",
+        "en": "Deals with terrorist attacks, survivor's syndrome and the forgotten victims.",
+        "es": "Evoca los atentados, el síndrome del superviviente y el olvido de las víctimas."
+      }
     },
     {
       "id": "025",
@@ -755,6 +890,269 @@
         "public"
       ],
       "sensible": false
+    },
+    {
+      "id": "030",
+      "titre": {
+        "fr": "À qui la faute ?",
+        "en": "Whose Fault Is It?",
+        "es": "¿De quién es la culpa?"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "030 A qui la faute",
+      "style": "A COMPLETER",
+      "bpm": null,
+      "duree": "A COMPLETER",
+      "album": "A COMPLETER",
+      "config": "A COMPLETER",
+      "themes": [
+        "précarité",
+        "exclusion sociale",
+        "inégalités",
+        "guerre",
+        "détresse humaine",
+        "accès aux soins"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la précarité, l'exclusion sociale, les inégalités, la guerre, la détresse humaine et les difficultés d'accès aux soins.",
+        "en": "Deals with poverty, social exclusion, inequality, war, human distress and difficult access to healthcare.",
+        "es": "Evoca la precariedad, la exclusión social, las desigualdades, la guerra, la angustia humana y las dificultades de acceso a la atención médica."
+      }
+    },
+    {
+      "id": "031",
+      "titre": {
+        "fr": "La fan d'Amy Winehouse",
+        "en": "Amy Winehouse's Fan",
+        "es": "La fan de Amy Winehouse"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "031 La fan d Amy Winehouse",
+      "style": "A COMPLETER",
+      "bpm": null,
+      "duree": "A COMPLETER",
+      "album": "A COMPLETER",
+      "config": "A COMPLETER",
+      "themes": [
+        "addictions",
+        "drogues",
+        "alcool",
+        "souffrance personnelle",
+        "autodestruction",
+        "mort prématurée"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde les addictions, la consommation de drogues et d'alcool, la souffrance personnelle, les comportements autodestructeurs et la mort prématurée.",
+        "en": "Deals with addiction, drug and alcohol use, personal suffering, self-destructive behaviour and premature death.",
+        "es": "Aborda las adicciones, el consumo de drogas y alcohol, el sufrimiento personal, las conductas autodestructivas y la muerte prematura."
+      }
+    },
+    {
+      "id": "032",
+      "titre": {
+        "fr": "Maison Blanche",
+        "en": "White House",
+        "es": "Casa Blanca"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "032 Maison Blanche",
+      "style": "A COMPLETER",
+      "bpm": null,
+      "duree": "A COMPLETER",
+      "album": "A COMPLETER",
+      "config": "A COMPLETER",
+      "themes": [
+        "guerre",
+        "bombardements",
+        "violences urbaines",
+        "victimes civiles",
+        "souffrance des enfants",
+        "inégalités sociales"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Aborde la guerre, les bombardements, les violences urbaines, la mort de civils, la souffrance des enfants et les inégalités sociales.",
+        "en": "Deals with war, bombings, urban violence, civilian deaths, children's suffering and social inequality.",
+        "es": "Aborda la guerra, los bombardeos, la violencia urbana, la muerte de civiles, el sufrimiento de los niños y las desigualdades sociales."
+      }
+    },
+    {
+      "id": "033",
+      "titre": {
+        "fr": "Le Père Noël est anonyme",
+        "en": "Santa Claus Is Anonymous",
+        "es": "Papá Noel es anónimo"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "033 Le Pere Noel est anonyme",
+      "style": "A COMPLETER",
+      "bpm": null,
+      "duree": "A COMPLETER",
+      "album": "A COMPLETER",
+      "config": "A COMPLETER",
+      "themes": [
+        "vol par effraction",
+        "faim",
+        "pauvreté",
+        "précarité",
+        "exclusion sociale",
+        "détresse humaine"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque le vol par effraction, la faim, la pauvreté, la précarité et l'exclusion sociale, sous l'angle de la détresse humaine.",
+        "en": "Deals with burglary, hunger, poverty, precariousness and social exclusion, through the lens of human distress.",
+        "es": "Evoca el robo con allanamiento, el hambre, la pobreza, la precariedad y la exclusión social, desde la perspectiva de la angustia humana."
+      }
+    },
+    {
+      "id": "034",
+      "titre": {
+        "fr": "Le yin et le yang, l’ombre et la lumière",
+        "en": "Yin and Yang, the Shadow and the Light",
+        "es": "El yin y el yang, la sombra y la luz"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "034 Le yin et le yang",
+      "style": "Rock alternatif cinématique · Blues rock",
+      "bpm": 76,
+      "duree": "~5:30",
+      "album": "A COMPLETER",
+      "config": "minotaure_solo",
+      "themes": [
+        "amour",
+        "couple",
+        "fibromyalgie",
+        "douleurs chroniques",
+        "traumatisme",
+        "résilience"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la fibromyalgie, les douleurs chroniques, la souffrance psychologique et les traumatismes du passé.",
+        "en": "Deals with fibromyalgia, chronic pain, psychological suffering and past trauma.",
+        "es": "Evoca la fibromialgia, el dolor crónico, el sufrimiento psicológico y los traumas del pasado."
+      }
+    },
+    {
+      "id": "035",
+      "titre": {
+        "fr": "Le monde que nous leur laisserons",
+        "en": "The World We’ll Leave Behind",
+        "es": "El mundo que les dejaremos"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "035 Le monde que nous leur laisserons",
+      "style": "Folk acoustique · Reggae roots",
+      "bpm": 68,
+      "duree": "~4:54",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "transmission",
+        "guerre",
+        "haine",
+        "racisme",
+        "tolérance",
+        "espoir"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la guerre, la haine, le racisme et les blessures du passé.",
+        "en": "Deals with war, hatred, racism and the wounds of the past.",
+        "es": "Evoca la guerra, el odio, el racismo y las heridas del pasado."
+      }
+    },
+    {
+      "id": "036",
+      "titre": {
+        "fr": "Quand la mémoire s'en mêle",
+        "en": "When Memory Meddles",
+        "es": "Cuando la memoria se enreda"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "036 Quand la memoire s'en mêle",
+      "style": "Pop alternative électro · Rock sombre minimaliste",
+      "bpm": 108,
+      "duree": "~4:34",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "maladie d'Alzheimer",
+        "mémoire",
+        "vieillesse",
+        "amour",
+        "couple"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la maladie d'Alzheimer, la perte de mémoire, la vieillesse et la confusion qu'elles entraînent dans un couple.",
+        "en": "Deals with Alzheimer's disease, memory loss, old age and the confusion they bring into a couple's life.",
+        "es": "Evoca la enfermedad de Alzheimer, la pérdida de memoria, la vejez y la confusión que provocan en una pareja."
+      }
+    },
+    {
+      "id": "037",
+      "titre": {
+        "fr": "Qui était la Bête ?",
+        "en": "But Who Is the Beast?",
+        "es": "¿Pero quién es la Bestia?"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "037 Qui etait la_Bete",
+      "style": "Folk-rock celtique · Récit",
+      "bpm": 136,
+      "duree": "~6:05",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "histoire",
+        "Bête du Gévaudan",
+        "peur",
+        "faim",
+        "injustice sociale",
+        "mort d'enfants"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque des disparitions et des morts d'enfants, la peur, la faim, la misère et l'injustice sociale.",
+        "en": "Deals with the disappearance and death of children, fear, hunger, poverty and social injustice.",
+        "es": "Evoca desapariciones y muertes de niños, el miedo, el hambre, la miseria y la injusticia social."
+      }
     }
   ]
 }
