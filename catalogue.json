@@ -1044,6 +1044,8 @@
       "themes": [
         "amour",
         "couple",
+        "schizophrénie",
+        "santé mentale",
         "fibromyalgie",
         "douleurs chroniques",
         "traumatisme",
@@ -1051,9 +1053,9 @@
       ],
       "sensible": true,
       "avertissement": {
-        "fr": "Évoque la fibromyalgie, les douleurs chroniques, la souffrance psychologique et les traumatismes du passé.",
-        "en": "Deals with fibromyalgia, chronic pain, psychological suffering and past trauma.",
-        "es": "Evoca la fibromialgia, el dolor crónico, el sufrimiento psicológico y los traumas del pasado."
+        "fr": "Évoque l'amour entre une personne atteinte de schizophrénie et une personne atteinte de fibromyalgie : douleurs chroniques, souffrance psychologique et traumatismes du passé.",
+        "en": "Deals with the love between a person living with schizophrenia and a person living with fibromyalgia: chronic pain, psychological suffering and past trauma.",
+        "es": "Evoca el amor entre una persona con esquizofrenia y una persona con fibromialgia: dolor crónico, sufrimiento psicológico y traumas del pasado."
       }
     },
     {
