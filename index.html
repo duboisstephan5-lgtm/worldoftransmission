@@ -55,6 +55,11 @@
     line-height: 1.1;
     text-shadow: 0 2px 20px rgba(0,0,0,0.8);
   }
+  .seasons { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; padding: 0 20px 8px; }
+  .season { display:flex; flex-direction:column; align-items:center; padding:10px 22px; border:1px solid rgba(184,150,46,0.45); border-radius:8px; color:#cfc6b0; text-decoration:none; font-family:'Cinzel',serif; letter-spacing:.06em; transition:all .2s; }
+  .season small { font-family:'Cormorant Garamond',serif; font-size:.85rem; opacity:.75; letter-spacing:0; }
+  .season:hover { border-color: var(--gold); color: var(--gold); }
+  .season.active { background: rgba(184,150,46,0.15); border-color: var(--gold); color: var(--gold); }
   .hero-dot { color: var(--gold); font-style: normal; }
   .hero-sym { font-size: 0.6em; vertical-align: middle; filter: drop-shadow(0 0 10px rgba(184,150,46,0.45)); }
   .hero-sub {
@@ -228,6 +233,11 @@
   <p class="hero-sub">Paroles / Lyrics / Letras · Pédagogique / Guide / Guía · Tablatures / Tabs / Tablaturas</p>
 </div>
 
+<nav class="seasons">
+  <a class="season active" href="./">📀 Vol. 1 · 2026<small>juin–déc. · Jun–Dec · jun–dic</small></a>
+  <a class="season" href="2027-janvier-juin/">📀 Vol. 2 · 2027<small>janv.–juin · Jan–Jun · ene–jun</small></a>
+</nav>
+
 <div class="filters">
   <div class="search-wrap">
     <input type="text" id="search" placeholder="Rechercher · Search · Buscar..." oninput="filterSearch(this.value)">
@@ -347,7 +357,9 @@ function render() {
   const filtered = catalogue.filter(matches);
   document.getElementById('count').textContent = filtered.length;
   const container = document.getElementById('cards');
-  if (filtered.length === 0) {
+  if (catalogue.length === 0) {
+    container.innerHTML = '<div class="empty">🎵 Bientôt · Coming soon · Próximamente</div>';
+  } else if (filtered.length === 0) {
     container.innerHTML = '<div class="empty">Aucune chanson ne correspond à ce filtre.</div>';
   } else {
     container.innerHTML = filtered.map(s => { try { return buildCard(s); } catch (e) { console.error('Entrée ignorée', s && s.id, e); return ''; } }).join('');
