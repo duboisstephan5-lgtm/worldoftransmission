@@ -1,0 +1,34 @@
+{
+  "id": "A COMPLETER",
+  "dossier": "Le_yin_et_le_yang",
+  "titre": {
+    "fr": "Le yin et le yang, l’ombre et la lumière",
+    "es": "El yin y el yang, la sombra y la luz",
+    "en": "Yin and Yang, the Shadow and the Light"
+  },
+  "soustitre": {
+    "es": "El yin y el yang, la sombra y la luz",
+    "en": "Yin and Yang, the Shadow and the Light"
+  },
+  "style": "Rock alternatif cinématique · Blues rock",
+  "bpm": 76,
+  "duree": "5:30",
+  "config": "solo",
+  "album": "A COMPLETER",
+  "sensible": true,
+  "themes": [
+    "amour",
+    "couple",
+    "schizophrénie",
+    "santé mentale",
+    "fibromyalgie",
+    "douleurs chroniques",
+    "traumatisme",
+    "résilience"
+  ],
+  "avertissement": {
+    "fr": "Évoque l'amour entre une personne atteinte de schizophrénie et une personne atteinte de fibromyalgie : douleurs chroniques, souffrance psychologique et traumatismes du passé.",
+    "en": "Deals with the love between a person living with schizophrenia and a person living with fibromyalgia: chronic pain, psychological suffering and past trauma.",
+    "es": "Evoca el amor entre una persona con esquizofrenia y una persona con fibromialgia: dolor crónico, sufrimiento psicológico y traumas del pasado."
+  }
+}
