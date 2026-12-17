@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "World of Transmission",
+    "name": "WoT – World of Transmission",
     "url": "https://worldoftransmission.org/2027-janvier-juin/",
     "description": "Paroles, guide pédagogique & ressources musicales — FR · ES · EN",
     "convention_fichiers": "Chaque dossier de chanson DOIT contenir exactement : index.html, chanter.html, pedagogique.html, tablatures_fr.html, tablatures_en.html, tablatures_es.html. Si une tablature n'est pas disponible, utiliser une copie de tablatures-indisponible_XX.html renommee selon la langue."
