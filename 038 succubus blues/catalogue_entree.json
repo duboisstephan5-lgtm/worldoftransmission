@@ -1,0 +1,32 @@
+{
+  "id": "038",
+  "titre": {
+    "fr": "Succubus Blues",
+    "es": "El Succubus Blues",
+    "en": "The Succubus Blues"
+  },
+  "soustitre": {
+    "es": "El Succubus Blues",
+    "en": "The Succubus Blues"
+  },
+  "dossier": "038 succubus blues",
+  "style": "Rock alternatif · Blues",
+  "bpm": 135,
+  "duree": "4:15",
+  "album": "",
+  "config": "duo",
+  "themes": [
+    "humour",
+    "séduction",
+    "liberté",
+    "identité",
+    "personnages surnaturels",
+    "complicité"
+  ],
+  "sensible": false,
+  "avertissement": {
+    "fr": "",
+    "en": "",
+    "es": ""
+  }
+}
