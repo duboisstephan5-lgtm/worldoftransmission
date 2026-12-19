@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Succubus Blues — Tablatures | World of Transmission</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<style>
+
+  :root { --gold:#b8962e; --parchment:#f5ecd7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background: radial-gradient(ellipse at center, #1c2038 0%, #10121c 70%, #08090f 100%); font-family:"Cormorant Garamond", serif; color:#2a1f10; padding:24px 12px 60px; }
+  .page { max-width:900px; margin:0 auto; background:var(--parchment); border:2px solid #4a5a8f; border-radius:10px; box-shadow:0 0 40px rgba(0,0,0,.6); padding:28px clamp(14px,4vw,44px); }
+  header { text-align:center; border-bottom:1px solid #4a5a8f; padding-bottom:16px; margin-bottom:18px; }
+  header h1 { font-family:"Cinzel", serif; font-size:1.4rem; margin:0 0 4px; }
+  .meta { font-size:.82rem; color:var(--gold); text-transform:uppercase; letter-spacing:.06em; }
+  .disclaimer { font-size:.78rem; opacity:.75; font-style:italic; text-align:center; margin:14px 0 20px; max-width:640px; margin-left:auto; margin-right:auto; }
+  .controls { display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin:18px 0 26px; }
+  button.instbtn, button.lvlbtn { font-family:"Cinzel", serif; font-size:.78rem; padding:7px 16px; border-radius:6px; border:1px solid #4a5a8f; background:#fff8ea; cursor:pointer; }
+  button.instbtn.active, button.lvlbtn.active { background:var(--gold); color:#fff; }
+  .sec-row { display:none; margin-bottom:18px; border-top:1px solid #c3cbe0; padding-top:10px; }
+  h4 { font-family:"Cinzel", serif; font-size:.95rem; margin:0 0 8px; color:#1c2038; }
+  .bar-ref { font-size:.72rem; color:var(--gold); font-weight:normal; margin-left:8px; }
+  pre.tab { font-family:"Courier New", monospace; font-size:.85rem; background:#efe2bf; border:1px solid #d8c79a; border-radius:6px; padding:10px 14px; overflow-x:auto; white-space:pre; margin:6px 0; max-width:100%; }
+  p.advice { font-size:.85rem; margin:4px 0 0; word-wrap:break-word; }
+  p.chord-center { font-size:.95rem; margin:6px 0 2px; }
+  body.pro .advice { display:none; }
+  footer { text-align:center; margin-top:30px; color:#3d4a70; font-size:.82rem; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .tips-block { background:#efe2bf; border:1px solid #d8c79a; border-radius:8px; padding:14px 18px; margin:22px 0; font-size:.85rem; }
+  .tips-block h4 { margin-top:0; }
+  body.pro .tips-block { display:none; }
+
+  body.i-basse .sec-row[data-inst="basse"] { display:block; }
+  body.i-guitare .sec-row[data-inst="guitare"] { display:block; }
+  body.i-harmonica .sec-row[data-inst="harmonica"] { display:block; }
+  body.i-clavier .sec-row[data-inst="clavier"] { display:block; }
+  body.i-violon .sec-row[data-inst="violon"] { display:block; }
+  .langnav { text-align:center; margin:-6px 0 12px; }
+  .langnav a { font-family:"Cinzel", serif; font-size:.75rem; margin:0 6px; padding:4px 10px; border:1px solid #4a5a8f; border-radius:5px; color:#1c2038; text-decoration:none; background:#fff8ea; }
+  .langnav a.cur { background:var(--gold); color:#fff; border-color:var(--gold); }
+</style>
+</head>
+<body class="i-basse">
+<div class="page">
+  <header>
+    <h1>Succubus Blues — Tablatures</h1>
+    <div class="meta">Basse · Guitare · Harmonica · Violon électrique — 135 BPM — Mi (blues) — 4:15 — Rock alternatif · Blues</div>
+  </header>
+  <div class="langnav"><a href="tablatures_fr.html" class="cur">🇫🇷 FR</a><a href="tablatures_en.html">🇬🇧 EN</a><a href="tablatures_es.html">🇪🇸 ES</a></div>
+  <p class="disclaimer">Tablatures établies à partir de l’enregistrement : à valider à l’oreille avant de jouer.</p>
+  <div class="controls">
+    <button class="instbtn active" onclick="setInst(this,'basse')">🎸 Basse</button>
+    <button class="instbtn" onclick="setInst(this,'guitare')">🎸 Guitare</button>
+    <button class="instbtn" onclick="setInst(this,'harmonica')">🎵 Harmonica</button>
+    <button class="instbtn" onclick="setInst(this,'violon')">🎻 Violon électrique</button>
+  </div>
+  <div class="controls">
+    <button class="lvlbtn active" onclick="setLevel(this,'tips')">Avec conseils</button>
+    <button class="lvlbtn" onclick="setLevel(this,'pro')">Tablature seule (Pro)</button>
+  </div>
+
+  <section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Intro <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <pre class="tab">G|-------1--|
+E|-0--0-----|</pre><p class="advice">Motif : Mi, Mi, Sol#.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Intro <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <p class="chord-center">Grille : <b>E5 – D5 – E5</b></p><pre class="tab">G|-------7--7--------|
+D|-2--2--7--7--2--2--|
+A|-2--2--5--5--2--2--|
+E|-0--0--------0--0--|</pre><p class="advice">Arpège sec sur la grille, puis entrée du groupe complet.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Intro <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <p class="chord-center">Notes : <b>Sol, Si, Sib, Sol#, Si, Sol#, Ré, Sol#, Sol, Mi</b></p><p class="advice">Phrase blues : appuyer les bends sur les notes longues.</p>
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Intro <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <p class="chord-center">Notes : <b>Sol, Si, Sib, Sol#, Si, Sol#, Sol, Mi, Si, Mi</b></p><p class="advice">Riff staccato : notes courtes et détachées, coups d’archet secs.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:17</span></h4>
+      <pre class="tab">G|----------0-----1--------|
+D|----0-----------------0--|
+E|-0-----0-----0-----0-----|</pre><p class="advice">Motif : Mi, Ré, Mi, Sol, Mi, Sol#, Mi, Ré.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:17</span></h4>
+      <p class="chord-center">Grille : <b>E5 – A5 – E5 – B5 – A5</b></p><pre class="tab">G|-------------------4--4--------|
+D|-2--2--7--7--2--2--4--4--7--7--|
+A|-2--2--7--7--2--2--2--2--7--7--|
+E|-0--0--5--5--0--0--------5--5--|</pre><p class="advice">Power chords, deux coups par accord ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:17</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:17</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Couplet 2 <span class="bar-ref">mesure 23 — 0:39</span></h4>
+      <pre class="tab">G|----0-----0--------|
+E|-0-----0-----0--0--|</pre><p class="advice">Motif : Mi, Sol, Mi, Sol, Mi, Mi.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Couplet 2 <span class="bar-ref">mesure 23 — 0:39</span></h4>
+      <p class="chord-center">Grille : <b>E5 – A5 – E5 – B5 – A5 – E5</b></p><pre class="tab">G|-------------------4--4--------------|
+D|-2--2--7--7--2--2--4--4--7--7--2--2--|
+A|-2--2--7--7--2--2--2--2--7--7--2--2--|
+E|-0--0--5--5--0--0--------5--5--0--0--|</pre><p class="advice">Power chords, deux coups par accord ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Couplet 2 <span class="bar-ref">mesure 23 — 0:39</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Couplet 2 <span class="bar-ref">mesure 23 — 0:39</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Pré-refrain <span class="bar-ref">mesure 37 — 1:04</span></h4>
+      <pre class="tab">G|----0-----0--1-----|
+E|-0-----0--------0--|</pre><p class="advice">Motif : Mi, Sol, Mi, Sol, Sol#, Mi.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Pré-refrain <span class="bar-ref">mesure 37 — 1:04</span></h4>
+      <p class="chord-center">Grille : <b>E5 – D5 – E5 – B5</b></p><pre class="tab">G|-------7--7--------4--4--|
+D|-2--2--7--7--2--2--4--4--|
+A|-2--2--5--5--2--2--2--2--|
+E|-0--0--------0--0--------|</pre><p class="advice">Coups arrêtés : frapper l’accord puis couper net, en même temps que la basse.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Pré-refrain <span class="bar-ref">mesure 37 — 1:04</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Pré-refrain <span class="bar-ref">mesure 37 — 1:04</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Refrain 1 <span class="bar-ref">mesure 46 — 1:20</span></h4>
+      <pre class="tab">D|-------1--0--|
+A|-0-----------|
+E|----0--------|</pre><p class="advice">Motif : La, Mi, Mib, Ré.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Refrain 1 <span class="bar-ref">mesure 46 — 1:20</span></h4>
+      <p class="chord-center">Grille : <b>A5 – E5 – D5 – A5 – B5 – E5</b></p><pre class="tab">G|-------------7--7--------4--4--------|
+D|-7--7--2--2--7--7--7--7--4--4--2--2--|
+A|-7--7--2--2--5--5--7--7--2--2--2--2--|
+E|-5--5--0--0--------5--5--------0--0--|</pre><p class="advice">Power chords, deux coups par accord ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Refrain 1 <span class="bar-ref">mesure 46 — 1:20</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Refrain 1 <span class="bar-ref">mesure 46 — 1:20</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Break instrumental <span class="bar-ref">mesure 63 — 1:50</span></h4>
+      <pre class="tab">D|----------0--|
+A|----1--------|
+E|-0-----0-----|</pre><p class="advice">Motif : Mi, Sib, Mi, Ré.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Break instrumental <span class="bar-ref">mesure 63 — 1:50</span></h4>
+      <p class="chord-center">Grille : <b>E5 – B5 – D5 – A5</b></p><pre class="tab">G|-------4--4--7--7--------|
+D|-2--2--4--4--7--7--7--7--|
+A|-2--2--2--2--5--5--7--7--|
+E|-0--0--------------5--5--|</pre><p class="advice">Riff pentatonique blues : la guitare lance, l’harmonica et le violon répondent.</p><p class="chord-center">Gamme du solo : <b>Mi pentatonique blues : Mi, Sol, La, Sib, Si, Ré</b></p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Break instrumental <span class="bar-ref">mesure 63 — 1:50</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Break instrumental <span class="bar-ref">mesure 63 — 1:50</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Couplet 3 <span class="bar-ref">mesure 73 — 2:08</span></h4>
+      
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Couplet 3 <span class="bar-ref">mesure 73 — 2:08</span></h4>
+      <p class="chord-center">Grille : <b>E5 – A5 – E5 – B5 – A5 – E5</b></p><pre class="tab">G|-------------------4--4--------------|
+D|-2--2--7--7--2--2--4--4--7--7--2--2--|
+A|-2--2--7--7--2--2--2--2--7--7--2--2--|
+E|-0--0--5--5--0--0--------5--5--0--0--|</pre><p class="advice">Power chords, deux coups par accord ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Couplet 3 <span class="bar-ref">mesure 73 — 2:08</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Couplet 3 <span class="bar-ref">mesure 73 — 2:08</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 86 — 2:31</span></h4>
+      <pre class="tab">G|-0--1-----|
+A|-------0--|</pre><p class="advice">Motif : Sol, Sol#, La.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 86 — 2:31</span></h4>
+      <p class="chord-center">Grille : <b>E5 – A5</b></p><pre class="tab">D|-2--2--7--7--|
+A|-2--2--7--7--|
+E|-0--0--5--5--|</pre><p class="advice">Coups arrêtés : frapper l’accord puis couper net, en même temps que la basse.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 86 — 2:31</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 86 — 2:31</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Refrain 2 <span class="bar-ref">mesure 93 — 2:43</span></h4>
+      <pre class="tab">A|-0--2--|</pre><p class="advice">Motif : La, Si.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Refrain 2 <span class="bar-ref">mesure 93 — 2:43</span></h4>
+      <p class="chord-center">Grille : <b>A5 – B5 – E5 – A5 – E5 – A5</b></p><pre class="tab">G|-------4--4--------------------------|
+D|-7--7--4--4--2--2--7--7--2--2--7--7--|
+A|-7--7--2--2--2--2--7--7--2--2--7--7--|
+E|-5--5--------0--0--5--5--0--0--5--5--|</pre><p class="advice">Power chords, deux coups par accord ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Refrain 2 <span class="bar-ref">mesure 93 — 2:43</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Refrain 2 <span class="bar-ref">mesure 93 — 2:43</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Pont parlé <span class="bar-ref">mesure 106 — 3:06</span></h4>
+      <pre class="tab">E|-0--0--0--0--0--0--0--|</pre><p class="advice">Motif : Mi, Mi, Mi, Mi, Mi, Mi, Mi.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Pont parlé <span class="bar-ref">mesure 106 — 3:06</span></h4>
+      <p class="chord-center">Grille : <b>E5 – D5 – A5 – E5 – B5 – D5</b></p><pre class="tab">G|-------7--7--------------4--4--7--7--|
+D|-2--2--7--7--7--7--2--2--4--4--7--7--|
+A|-2--2--5--5--7--7--2--2--2--2--5--5--|
+E|-0--0--------5--5--0--0--------------|</pre><p class="advice">Jeu allégé sous la voix parlée, puis montée progressive.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Pont parlé <span class="bar-ref">mesure 106 — 3:06</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Pont parlé <span class="bar-ref">mesure 106 — 3:06</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Refrain final <span class="bar-ref">mesure 126 — 3:42</span></h4>
+      <pre class="tab">D|----------------0--|
+E|-0--0--0--0--0-----|</pre><p class="advice">Motif : Mi, Mi, Mi, Mi, Mi, Ré.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Refrain final <span class="bar-ref">mesure 126 — 3:42</span></h4>
+      <p class="chord-center">Grille : <b>E5 – D5 – A5</b></p><pre class="tab">G|-------7--7--------|
+D|-2--2--7--7--7--7--|
+A|-2--2--5--5--7--7--|
+E|-0--0--------5--5--|</pre><p class="advice">Pleine puissance jusqu’à l’arrêt net final.</p><p class="chord-center">Gamme du solo : <b>Mi pentatonique blues : Mi, Sol, La, Sib, Si, Ré</b></p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Refrain final <span class="bar-ref">mesure 126 — 3:42</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Refrain final <span class="bar-ref">mesure 126 — 3:42</span></h4>
+      <p class="chord-center">Notes : <b>Mi, Si, Ré, Mi, Fa#, Mi</b></p><p class="advice">Riff staccato : notes courtes et détachées, coups d’archet secs.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Outro <span class="bar-ref">mesure 139 — 4:05</span></h4>
+      <pre class="tab">D|----------0-----|
+A|-------------0--|
+E|-0--0--0--------|</pre><p class="advice">Motif : Mi, Mi, Mi, Ré, La.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Outro <span class="bar-ref">mesure 139 — 4:05</span></h4>
+      <p class="chord-center">Grille : <b>E5 – A5 – E5 – G5 – E5</b></p><pre class="tab">D|-2--2--7--7--2--2--5--5--2--2--|
+A|-2--2--7--7--2--2--5--5--2--2--|
+E|-0--0--5--5--0--0--3--3--0--0--|</pre><p class="advice">Dernier coup d’ensemble puis arrêt net.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Outro <span class="bar-ref">mesure 139 — 4:05</span></h4>
+      
+    </div><div class="sec-row" data-inst="violon">
+      <h4>Outro <span class="bar-ref">mesure 139 — 4:05</span></h4>
+      
+    </div></section>
+
+  <div class="tips-block">
+    <h4>Conseils généraux</h4>
+    <p class="advice">Tonalité : Mi (blues), 135 BPM. Rock alternatif aux couleurs blues : la grille tourne autour de Mi avec des power chords sur les degrés I, IV et V. L’harmonica et le violon électrique ouvrent la chanson et se répondent dans le break. Les pré-refrains sont en coups arrêtés, les refrains à pleine puissance, et le morceau finit sur un arrêt net de tout le groupe. Pour improviser : gamme de Mi pentatonique blues.</p>
+  </div>
+
+  <footer>🌐 worldoftransmission.com · © 2026 Damon &amp; Betty Blue — World of Transmission</footer>
+</div>
+<script>
+const INSTS=["i-basse","i-guitare","i-harmonica","i-violon"];
+function setInst(btn, inst){
+  document.body.classList.remove(...INSTS);
+  document.body.classList.add("i-"+inst);
+  document.querySelectorAll(".instbtn").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+}
+function setLevel(btn, lvl){
+  document.body.classList.toggle("pro", lvl==="pro");
+  document.querySelectorAll(".lvlbtn").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+}
+</script>
+</body>
+</html>
