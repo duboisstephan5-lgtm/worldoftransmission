@@ -235,27 +235,86 @@
     .card-num { font-size: 0.8rem; }
     .hero-title { font-size: 5.2vw; white-space: nowrap; }
   }
+
+  /* En-tête bannière TRANSMISSION */
+  .seasons { padding-top: 16px; }
+  .hero { padding: 0 0 32px; background: #0e0a04; }
+  .hero::before { display: none; }
+  .banner { position: relative; max-width: 1280px; margin: 0 auto; }
+  .banner img { display: block; width: 100%; height: auto; }
+  .banner::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, transparent 80%, #0e0a04 100%), linear-gradient(90deg, #0e0a04 0%, transparent 7%, transparent 93%, #0e0a04 100%); }
+  .hero-head { position: relative; padding: 0 16px; }
+  .hero-over { font-family: "Cinzel", serif; color: #cfc6b0; font-size: clamp(.8rem, 2.4vw, 1.1rem); letter-spacing: .08em; display: block; }
+  .hero-title { font-family: "Cinzel", serif; font-weight: 600; white-space: normal; }
+  .hero-big { display: block; font-size: clamp(2rem, 8.6vw, 5rem); letter-spacing: .06em; line-height: 1.15; }
+  .hero-learn { font-family: "Cinzel", serif; color: var(--parchment); font-size: clamp(.85rem, 2.3vw, 1.15rem); line-height: 1.7; margin-top: 8px; }
+  .hero-learn span { display: inline-block; margin: 0 12px; }
+  .hero-com { margin-top: 18px; font-size: 1.05rem; }
+  .hero-com a { color: var(--gold-light); }
+
+  /* Menu commun avec worldoftransmission.com */
+  .site-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 36px; padding: 16px 20px; background: #121212; border-bottom: 1px solid #3a2a10; }
+  .site-name { font-family: "Cinzel", serif; font-weight: 700; font-size: 1.15rem; color: var(--gold-light); text-decoration: none; }
+  .site-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 20px; }
+  .site-menu a { color: #e6dfcf; text-decoration: none; font-size: 1.08rem; padding: 7px 0; border-bottom: 2px solid transparent; }
+  .site-menu a:hover { color: var(--gold-light); }
+  .site-menu a[aria-current] { color: var(--gold-light); border-color: var(--gold); }
+  @media (max-width: 600px) { .site-top { padding: 12px 10px; } .site-menu { display: grid; grid-template-columns: auto auto; gap: 0 26px; justify-content: center; } }
+
+  /* Rubriques */
+  .rubriques { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 56px; padding: 22px 12px 20px; }
+  .rubrique { text-align: center; }
+  .rub-title { font-family: "Cinzel", serif; color: #e8d5a0; font-size: 1rem; margin-bottom: 10px; }
+  .rubriques .seasons { padding: 0; }
+  .season.soon { opacity: .75; border-style: dashed; }
 </style>
+<link rel="canonical" href="https://worldoftransmission.org/">
 </head>
 <body>
+<header class="site-top">
+  <a class="site-name" href="https://worldoftransmission.com/">❤️ WoT – World of Transmission ♠️</a>
+  <nav class="site-menu" aria-label="Menu principal">
+    <a href="https://worldoftransmission.com/">🌀 Accueil</a>
+    <a href="https://worldoftransmission.com/accueil/ia-ma-complice/">🤍 IA, ma complice</a>
+    <a href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+    <a href="./" aria-current="true">🍀 Transmission</a>
+    <a href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+    <a href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+    <a href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+    <a href="https://www.facebook.com/trefleminotaure">✉️ Contact</a>
+  </nav>
+</header>
+
 
 <div class="hero">
-  <h1 class="hero-title"><span class="hero-sym">❤️</span> WoT <span class="hero-dot">–</span> World <span class="hero-dot">of</span> Transmission <span class="hero-sym">♠️</span></h1>
+  <div class="banner"><img src="banniere-transmission.jpg" width="1785" height="756" alt="Betty Blue enseigne les langues et Damon la guitare, devant un tableau noir où figurent FR, EN, ES et une tablature, avec une classe d'élèves de tous âges et de tous horizons"></div>
+  <div class="hero-head">
+  <h1 class="hero-title"><span class="hero-over">❤️ WoT – World of Transmission .org ♠️</span> <span class="hero-big">TRANSMISSION</span></h1>
+  <p class="hero-learn"><span>Langues · Languages · Idiomas</span> <span>Tablatures · Tabs · Tablaturas</span></p>
+  </div>
   <p class="hero-desc">Damon &amp; Betty Blue – Poetic Alternative Rock</p>
   <div class="motto">
     <p class="fr">Les langues, comme la musique, ne devraient jamais être freinées par les frontières.</p>
     <p class="en">Languages, like music, should never be held back by borders.</p>
     <p class="es">Las lenguas, al igual que la música, nunca deberían verse limitadas por las fronteras.</p>
-    <hr>
-    <p class="tr-title">🪶 🎓 TRANSMISSION</p>
     <p class="tagline">Une chanson. Trois langues. Une infinité de passerelles.<br><span>One song. Three languages. Endless bridges. · Una canción. Tres idiomas. Infinitos puentes.</span></p>
   </div>
-  <p class="hero-sub">Paroles / Lyrics / Letras · Pédagogique / Guide / Guía · Tablatures / Tabs / Tablaturas</p>
 </div>
 
-<nav class="seasons">
-  <a class="season active" href="./">📀 Vol. 1 · 2026<small>juin–déc. · Jun–Dec · jun–dic</small></a>
-  <a class="season" href="2027-janvier-juin/">📀 Vol. 2 · 2027<small>janv.–juin · Jan–Jun · ene–jun</small></a>
+<nav class="rubriques" aria-label="Rubriques">
+  <div class="rubrique"><p class="rub-title">🎓 Pédagogique · Learn · Aprender</p>
+    <div class="seasons">
+      <a class="season active" href="./" aria-current="page">N° 1 · 2026<small>juin–déc. · Jun–Dec · jun–dic</small></a>
+      <a class="season" href="2027-janvier-juin/">N° 2 · 2027<small>janv.–juin · Jan–Jun · ene–jun</small></a>
+    </div>
+  </div>
+  <div class="rubrique"><p class="rub-title">📜 Textes · Lyrics · Letras</p>
+    <div class="seasons">
+      <a class="season" href="textes-1-archives-trefle-minotaure/">N° 1 · Archives<small>Univers de Trèfle Minotaure</small></a>
+      <span class="season soon">N° 2 · 2027<small>dès janvier · from January · desde enero</small></span>
+    </div>
+  </div>
 </nav>
 
 <div class="filters">
@@ -266,15 +325,79 @@
 
 <div class="catalogue">
   <div class="cat-header">
-    <span id="count">—</span> chanson(s) — catalogue mis à jour automatiquement
+    <span id="count">35</span> chanson(s) — catalogue mis à jour automatiquement
   </div>
-  <div id="cards"></div>
+  <div id="cards">
+    <!-- Liste fixe lue par les moteurs de recherche ; remplacée à l'écran par catalogue.json -->
+    <div class="card"><div class="card-inner"><div class="card-num">000</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="000%209-11%20survivor%20-%20remember%20us/">9/11 Survivors — Remember Us</a></div><div class="tab-line"><a href="000%209-11%20survivor%20-%20remember%20us/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="000%209-11%20survivor%20-%20remember%20us/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="000%209-11%20survivor%20-%20remember%20us/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">001</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="001%20ombres%20des%20villes/">Ombres des villes / Shadow of the City / Sombras de la ciudad</a></div><div class="tab-line"><a href="001%20ombres%20des%20villes/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="001%20ombres%20des%20villes/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="001%20ombres%20des%20villes/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">002</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/">Amour interdit à Téhéran / Forbidden Love in Tehran / Amor prohibido en Teherán</a></div><div class="tab-line"><a href="002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">003</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="003%20tu%20vois%20papa/">Tu vois papa (L&#x27;héritage du vice) / You See, Dad (The Legacy of Vice) / ¿Ves, papá? (La herencia del vicio)</a></div><div class="tab-line"><a href="003%20tu%20vois%20papa/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="003%20tu%20vois%20papa/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="003%20tu%20vois%20papa/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">004</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="004%20addiction%20contre%20addiction/">Addiction contre addiction / Addiction Against Addiction / Adicción contra adicción</a></div><div class="tab-line"><a href="004%20addiction%20contre%20addiction/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="004%20addiction%20contre%20addiction/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="004%20addiction%20contre%20addiction/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">005</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="005%20l%20amour%20pas%20la%20guerre/">L&#x27;amour... pas la guerre / Love... Not War / Amor... no guerra</a></div><div class="tab-line"><a href="005%20l%20amour%20pas%20la%20guerre/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="005%20l%20amour%20pas%20la%20guerre/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="005%20l%20amour%20pas%20la%20guerre/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">006</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="006%20le%20dernier%20voyage/">Le dernier voyage / The Last Journey / El último viaje</a></div><div class="tab-line"><a href="006%20le%20dernier%20voyage/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="006%20le%20dernier%20voyage/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="006%20le%20dernier%20voyage/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">007</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="007%20berceuse%20noire/">Berceuse noire / Dark Lullaby / Canción de cuna oscura</a></div><div class="tab-line"><a href="007%20berceuse%20noire/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="007%20berceuse%20noire/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="007%20berceuse%20noire/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">008</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="008%20gansta%20paradis%20scolaire/">Gangsta paradis scolaire / School Gangsta Paradise / Paraíso gangsta escolar</a></div><div class="tab-line"><a href="008%20gansta%20paradis%20scolaire/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="008%20gansta%20paradis%20scolaire/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="008%20gansta%20paradis%20scolaire/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">009</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="009%20les%20fantomes%20de%20la%20tol%C3%A9rances/">Les Fantômes de la Tolérance / Ghosts of Tolerance / Fantasmas de Tolerancia</a></div><div class="tab-line"><a href="009%20les%20fantomes%20de%20la%20tol%C3%A9rances/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="009%20les%20fantomes%20de%20la%20tol%C3%A9rances/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="009%20les%20fantomes%20de%20la%20tol%C3%A9rances/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">010</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="010%20part%201%20le%20serment%20du%20labyrinthe/">Le serment du labyrinthe — Partie 1 / The Labyrinth&#x27;s Oath — Part 1 / El juramento del laberinto — Parte 1</a></div><div class="tab-line"><a href="010%20part%201%20le%20serment%20du%20labyrinthe/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="010%20part%201%20le%20serment%20du%20labyrinthe/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="010%20part%201%20le%20serment%20du%20labyrinthe/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">011</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="011%20part%202%20la%20main%20tendue/">La main tendue — Partie 2 / The Helping Hand — Part 2 / La mano tendida — Parte 2</a></div><div class="tab-line"><a href="011%20part%202%20la%20main%20tendue/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="011%20part%202%20la%20main%20tendue/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="011%20part%202%20la%20main%20tendue/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">012</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="012%20part%203%2025%20ans%20apres/">25 ans après — Partie 3 / 25 Years Later — Part 3 / 25 años después — Parte 3</a></div><div class="tab-line"><a href="012%20part%203%2025%20ans%20apres/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="012%20part%203%2025%20ans%20apres/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="012%20part%203%2025%20ans%20apres/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">013</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="013%20sous%20les%20cendres/">Sous les cendres / Under the Ashes / Bajo las cenizas</a></div><div class="tab-line"><a href="013%20sous%20les%20cendres/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="013%20sous%20les%20cendres/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="013%20sous%20les%20cendres/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">014</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="014%20les%20cicatrices%20du%20vide/">Les cicatrices du vide / The Scars of the Void / Las cicatrices del vacío</a></div><div class="tab-line"><a href="014%20les%20cicatrices%20du%20vide/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="014%20les%20cicatrices%20du%20vide/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="014%20les%20cicatrices%20du%20vide/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">015</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="015%20Frontieres%20de%20cendre/">Frontières de cendre / Borders of Ash / Fronteras de ceniza</a></div><div class="tab-line"><a href="015%20Frontieres%20de%20cendre/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="015%20Frontieres%20de%20cendre/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="015%20Frontieres%20de%20cendre/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">016</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="016%20vencido/">Vaincu / Vanquished / Vencido</a></div><div class="tab-line"><a href="016%20vencido/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="016%20vencido/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="016%20vencido/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">017</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="017%20sous%20le%20voile%20la%20lumiere/">Sous le voile, la lumière / I Saw Beneath a Veil... No More Light / Vi bajo un velo... Ya no hay luz</a></div><div class="tab-line"><a href="017%20sous%20le%20voile%20la%20lumiere/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="017%20sous%20le%20voile%20la%20lumiere/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="017%20sous%20le%20voile%20la%20lumiere/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">018</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="018%20les%20reves%20portent%20le%20meme%20visage/">Les rêves portent le même visage / Dreams Wear the Same Face / Los sueños llevan el mismo rostro</a></div><div class="tab-line"><a href="018%20les%20reves%20portent%20le%20meme%20visage/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="018%20les%20reves%20portent%20le%20meme%20visage/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="018%20les%20reves%20portent%20le%20meme%20visage/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">019</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/">Plombé — Le système a la dent dure / Weighed Down — The System Dies Hard / Agobiado — El sistema es duro de matar</a></div><div class="tab-line"><a href="019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">020</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/">Bonnie and Clyde — Les enfants du système (version blues-rock) / Bonnie and Clyde — Children of the System (Blues-Rock Version) / Bonnie y Clyde — Los hijos del sistema (versión blues-rock)</a></div><div class="tab-line"><a href="020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">020bis</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="020bis%20-%20Bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20dance)/">Bonnie and Clyde — Les enfants du système (version dance) / Bonnie and Clyde — Children of the System (Dance Version) / Bonnie y Clyde — Los hijos del sistema (versión dance)</a></div><div class="tab-line"><a href="020bis%20-%20Bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20dance)/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="020bis%20-%20Bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20dance)/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="020bis%20-%20Bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20dance)/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">021</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="021%20-%2011M%20glost%20of%20Atocha/">11M — Le fantôme d&#x27;Atocha / 11M — Ghost of Atocha / 11M — El fantasma de Atocha</a></div><div class="tab-line"><a href="021%20-%2011M%20glost%20of%20Atocha/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="021%20-%2011M%20glost%20of%20Atocha/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="021%20-%2011M%20glost%20of%20Atocha/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">022</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/">Où es-tu, toi, toi, mon toit ? / Where Are You, You, You, My Roof? / ¿Dónde estás, tú, tú, mi techo?</a></div><div class="tab-line"><a href="022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">023</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="023%20ziin%20comme%20bob%20marley/">Ziin — Comme Bob Marley / Ziin — Like Bob Marley / Ziin — Como Bob Marley</a></div><div class="tab-line"><a href="023%20ziin%20comme%20bob%20marley/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="023%20ziin%20comme%20bob%20marley/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="023%20ziin%20comme%20bob%20marley/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">024</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="024%20le%20mur%20mur%20des%20silencieux/">Le mur(mur) des silencieux / The Mur(mur) of the Silenced / El mur(mullo) de los que callan</a></div><div class="tab-line"><a href="024%20le%20mur%20mur%20des%20silencieux/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="024%20le%20mur%20mur%20des%20silencieux/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="024%20le%20mur%20mur%20des%20silencieux/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">025</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="025%20ecrans%20of%20the%20life%20de%20la%20noche/">Écrans of the Life de la Noche</a></div><div class="tab-line"><a href="025%20ecrans%20of%20the%20life%20de%20la%20noche/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="025%20ecrans%20of%20the%20life%20de%20la%20noche/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="025%20ecrans%20of%20the%20life%20de%20la%20noche/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">026</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="026%20les%20chaussures%20du%20silence/">Les chaussures du silence / The Shoes of Silence / Los zapatos del silencio</a></div><div class="tab-line"><a href="026%20les%20chaussures%20du%20silence/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="026%20les%20chaussures%20du%20silence/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="026%20les%20chaussures%20du%20silence/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">027</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="027%20six%20points%20de%20lumiere/">Six points de lumière / Six Points of Light / Seis puntos de luz</a></div><div class="tab-line"><a href="027%20six%20points%20de%20lumiere/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="027%20six%20points%20de%20lumiere/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="027%20six%20points%20de%20lumiere/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">028</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="028%20faites-en%20un%20monde%20bon%20partie%201/">Faites-en un monde bon — Partie 1 / Make It a Better World — Part 1 / Hagamos un mundo mejor — Parte 1</a></div><div class="tab-line"><a href="028%20faites-en%20un%20monde%20bon%20partie%201/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="028%20faites-en%20un%20monde%20bon%20partie%201/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="028%20faites-en%20un%20monde%20bon%20partie%201/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">029</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="029%20faites-en%20un%20monde%20bon%20partie%202/">Faites-en un monde bon — Partie 2 / Make It a Better World — Part 2 / Hagamos un mundo mejor — Parte 2</a></div><div class="tab-line"><a href="029%20faites-en%20un%20monde%20bon%20partie%202/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="029%20faites-en%20un%20monde%20bon%20partie%202/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="029%20faites-en%20un%20monde%20bon%20partie%202/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">030</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="030%20A%20qui%20la%20faute/">À qui la faute ? / Whose Fault Is It? / ¿De quién es la culpa?</a></div><div class="tab-line"><a href="030%20A%20qui%20la%20faute/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="030%20A%20qui%20la%20faute/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="030%20A%20qui%20la%20faute/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">031</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="031%20La%20fan%20d%20Amy%20Winehouse/">La fan d&#x27;Amy Winehouse / Amy Winehouse&#x27;s Fan / La fan de Amy Winehouse</a></div><div class="tab-line"><a href="031%20La%20fan%20d%20Amy%20Winehouse/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="031%20La%20fan%20d%20Amy%20Winehouse/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="031%20La%20fan%20d%20Amy%20Winehouse/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">032</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="032%20Maison%20Blanche/">Maison Blanche / White House / Casa Blanca</a></div><div class="tab-line"><a href="032%20Maison%20Blanche/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="032%20Maison%20Blanche/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="032%20Maison%20Blanche/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">033</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="033%20Le%20Pere%20Noel%20est%20anonyme/">Le Père Noël est anonyme / Santa Claus Is Anonymous / Papá Noel es anónimo</a></div><div class="tab-line"><a href="033%20Le%20Pere%20Noel%20est%20anonyme/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="033%20Le%20Pere%20Noel%20est%20anonyme/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="033%20Le%20Pere%20Noel%20est%20anonyme/paroles-es.html">Letra</a></div></div></div></div>
+  </div>
 </div>
 
-<footer>
-  <a href="https://worldoftransmission.com" target="_blank">🌐 worldoftransmission.com</a>
-  &nbsp;·&nbsp; © 2026 WoT – World of Transmission · Damon &amp; Betty Blue
-  &nbsp;·&nbsp; Tous droits réservés
+<footer style="padding:0;border:0">
+<div style="background:#121212;color:#e6dfcf;border-top:2px solid #b8962e;padding:36px 20px 24px;font-family:Georgia,serif;font-size:17px;line-height:1.4;letter-spacing:0;text-align:left">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:28px 48px;max-width:1100px;margin:0 auto">
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎵 L’univers musical</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.com</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/">🇫🇷 Accueil en français</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-en/">🇬🇧 Home in English</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-es/">🇪🇸 Inicio en español</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎓 Transmission</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.org</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/">🗣️ Langues et tablatures, vol. 1 · 2026</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/2027-janvier-juin/">🎸 Langues et tablatures, vol. 2 · 2027</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/textes-1-archives-trefle-minotaure/">📜 Textes des chansons, archives</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">❤️ Damon &amp; Betty Blue ♠️</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">Nous suivre · Follow us · Síguenos</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.youtube.com/@bettybluedamon">▶️ YouTube @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.tiktok.com/@bettybluedamon">🎬 TikTok @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.facebook.com/trefleminotaure">📘 Facebook</a>
+</div>
+</div>
+<p style="text-align:center;margin:30px 0 0;padding-top:18px;border-top:1px solid #3a2a10;color:#b8a880;font-size:15px">Une chanson. Trois langues. Une infinité de passerelles.<br>© 2026–2027 WoT – World of Transmission · Damon &amp; Betty Blue · Tous droits réservés</p>
+</div>
 </footer>
 
 <script>
@@ -355,6 +478,14 @@ function buildCard(s) {
           <div class="card-links" onclick="event.stopPropagation()">
             ${linkChanter}
             ${linkPed}
+          </div>
+          <div class="tab-line" onclick="event.stopPropagation()">
+            <span class="tab-label">📜</span>
+            <a href="${d}paroles-fr.html">Paroles</a>
+            <span class="sep">|</span>
+            <a href="${d}paroles-en.html">Lyrics</a>
+            <span class="sep">|</span>
+            <a href="${d}paroles-es.html">Letra</a>
           </div>
           <div class="tab-line" onclick="event.stopPropagation()">
             <span class="tab-label">🎸</span>

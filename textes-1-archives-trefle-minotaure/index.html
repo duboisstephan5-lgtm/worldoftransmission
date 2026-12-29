@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archives – Univers de Trèfle Minotaure : textes et vidéos des chansons | World of Transmission</title>
+<meta name="description" content="Répertoire n° 1 des chansons de Trèfle Minotaure, devenus Damon &amp; Betty Blue : vidéos, paroles en français, anglais et espagnol, classées par sous-titres.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #b8962e;
+    --gold-light: #d4b87a;
+    --dark: #0e0a04;
+    --dark2: #1a1008;
+    --dark3: #2a1810;
+    --parchment: #f5ecd7;
+    --parchment2: #ecdfc0;
+    --text: #2a1f10;
+    --muted: #8a7a55;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--dark);
+    color: var(--parchment);
+    font-family: "Cormorant Garamond", serif;
+    min-height: 100vh;
+  }
+
+  .hero {
+    background: linear-gradient(160deg, #0e0a04 0%, #1a0e06 50%, #0a0812 100%);
+    border-bottom: 1px solid #3a2a10;
+    padding: 60px 24px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(184,150,46,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-clover {
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 16px;
+    filter: drop-shadow(0 0 12px rgba(184,150,46,0.4));
+  }
+  .hero-title {
+    font-family: "IM Fell English", serif;
+    font-size: clamp(2rem, 6vw, 3.4rem);
+    color: #e8d5a0;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.8);
+  }
+  .seasons { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; padding: 0 20px 8px; }
+  .season { display:flex; flex-direction:column; align-items:center; padding:10px 22px; border:1px solid rgba(184,150,46,0.45); border-radius:8px; color:#cfc6b0; text-decoration:none; font-family:'Cinzel',serif; letter-spacing:.06em; transition:all .2s; }
+  .season small { font-family:'Cormorant Garamond',serif; font-size:.85rem; opacity:.75; letter-spacing:0; }
+  .season:hover { border-color: var(--gold); color: var(--gold); }
+  .season.active { background: rgba(184,150,46,0.15); border-color: var(--gold); color: var(--gold); }
+  .hero-dot { color: var(--gold); font-style: normal; }
+  .hero-sym { font-size: 0.6em; vertical-align: middle; filter: drop-shadow(0 0 10px rgba(184,150,46,0.45)); }
+  .hero-sub {
+    font-family: "Cinzel", serif;
+    font-size: clamp(0.65rem, 2vw, 0.85rem);
+    color: var(--gold);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-top: 10px;
+  }
+  .hero-wot { font-family:'Cinzel',serif; color: var(--gold); letter-spacing:.45em; font-size:.95rem; margin:0 0 6px; opacity:.9; }
+  .motto { max-width: 760px; margin: 18px auto 6px; padding: 0 20px; text-align:center; }
+  .motto p { margin: 4px 0; font-family:'Cormorant Garamond',serif; font-size: 1.12rem; line-height:1.45; }
+  .motto .fr { color:#efe6d0; font-weight:600; }
+  .motto .en { color: var(--gold); font-style: italic; }
+  .motto .es { color:#d9895a; font-style: italic; }
+  .motto hr { border:0; border-top:1px solid rgba(184,150,46,0.35); width:60%; margin:14px auto; }
+  .motto .tr-title { font-family:'Cinzel',serif; letter-spacing:.12em; color:#efe6d0; font-size:1.05rem; margin-bottom:6px; }
+  .motto .tagline { color:#cfc6b0; font-size:1.02rem; }
+  .motto .tagline span { opacity:.8; }
+  @media (max-width: 600px) { .motto p { font-size: 1rem; } }
+  .hero-desc {
+    font-style: italic;
+    color: #b8a880;
+    font-size: 1rem;
+    margin-top: 16px;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+  }
+
+  .filters {
+    background: var(--dark2);
+    border-bottom: 1px solid #2a1e0a;
+    padding: 14px 24px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .f-label {
+    font-family: "Cinzel", serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-right: 4px;
+  }
+  .fbtn {
+    font-family: "Cinzel", serif;
+    font-size: 0.7rem;
+    padding: 5px 14px;
+    border-radius: 20px;
+    border: 1px solid #3a2a10;
+    background: transparent;
+    color: var(--gold-light);
+    cursor: pointer;
+    letter-spacing: 0.08em;
+    transition: all 0.18s;
+  }
+  .fbtn:hover, .fbtn.on { background: var(--gold); color: #fff; border-color: var(--gold); }
+  .search-wrap { flex: 1; max-width: 260px; }
+  .search-wrap input {
+    width: 100%;
+    background: #1a1208;
+    border: 1px solid #3a2a10;
+    border-radius: 20px;
+    color: var(--parchment);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.9rem;
+    padding: 5px 14px;
+    outline: none;
+  }
+  .search-wrap input::placeholder { color: #5a4a30; }
+  .search-wrap input:focus { border-color: var(--gold); }
+
+  .catalogue { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+  .cat-header {
+    font-family: "Cinzel", serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #2a1e0a;
+  }
+  #count { color: var(--gold); }
+
+  .card {
+    background: linear-gradient(135deg, #1a1208 0%, #150e06 100%);
+    border: 1px solid #2a1e0a;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .card { cursor: pointer; }
+  .card:hover { border-color: #4a3418; box-shadow: 0 4px 24px rgba(0,0,0,0.5), 0 0 0 1px rgba(184,150,46,0.1); }
+  .card-inner { display: grid; grid-template-columns: 64px 1fr auto; gap: 0; align-items: stretch; }
+  .card-num {
+    background: var(--dark3);
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Cinzel", serif; font-size: 1rem; color: var(--gold);
+    border-right: 1px solid #2a1e0a; padding: 20px 0; letter-spacing: 0.05em;
+  }
+  .card-body { padding: 14px 20px; }
+  .card-titles { margin-bottom: 6px; }
+  .card-main-title { font-family: "IM Fell English", serif; font-size: 1.2rem; color: #e8d5a0; line-height: 1.2; }
+  .card-sub-titles { font-family: "Cinzel", serif; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.1em; margin-top: 3px; }
+  .card-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .pill { font-family: "Cinzel", serif; font-size: 0.6rem; padding: 2px 8px; border-radius: 12px; letter-spacing: 0.06em; border: 1px solid; }
+  .pill-style { background: #1a1a2a; color: #8888cc; border-color: #2a2a4a; }
+  .pill-bpm { background: #1a2a1a; color: #88cc88; border-color: #2a4a2a; }
+  .pill-config { background: #2a1a2a; color: #cc88cc; border-color: #4a2a4a; }
+  .pill-album { background: #2a1a0a; color: var(--gold-light); border-color: #4a2a10; }
+  .pill-warn { background: #2a0808; color: #f0a0a0; border-color: #4a1010; }
+  .card-warn { font-style: italic; font-size: 0.88rem; color: #e0a8a8; line-height: 1.4; margin: -2px 0 10px; padding-left: 8px; border-left: 2px solid #6a1a1a; }
+  .card-warn-tr { display: block; font-size: 0.78rem; color: #a07878; margin-top: 2px; }
+  .card-links { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tab-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-family: "Cinzel", serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    color: var(--gold-light);
+  }
+  .tab-line .tab-label { color: var(--muted); }
+  .tab-line a { color: var(--gold-light); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+  .tab-line a:hover { color: #fff; }
+  .tab-line .sep { opacity: 0.4; }
+  .lbtn {
+    font-family: "Cinzel", serif; font-size: 0.62rem; padding: 5px 12px; border-radius: 4px;
+    text-decoration: none; letter-spacing: 0.08em; border: 1px solid; transition: all 0.18s;
+    display: inline-flex; align-items: center; gap: 5px;
+  }
+  .lbtn-chanter { background: #1a1a2a; color: #9090dd; border-color: #3a3a6a; }
+  .lbtn-chanter:hover { background: #3a3a8a; color: #fff; border-color: #6060cc; }
+  .lbtn-ped { background: #1a2a1a; color: #70aa70; border-color: #2a4a2a; }
+  .lbtn-ped:hover { background: #2a5a2a; color: #fff; border-color: #4a8a4a; }
+  .lbtn-tab { background: #2a1a0a; color: var(--gold-light); border-color: #4a2a10; }
+  .lbtn-tab:hover { background: #5a3010; color: #fff; border-color: var(--gold); }
+  .card-lang { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 16px; gap: 4px; border-left: 1px solid #2a1e0a; background: #120e06; }
+  .lang-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); opacity: 0.6; }
+  .lang-label { font-family: "Cinzel", serif; font-size: 0.55rem; color: var(--muted); letter-spacing: 0.1em; writing-mode: vertical-rl; transform: rotate(180deg); }
+
+  .empty { text-align: center; padding: 60px 20px; color: var(--muted); font-style: italic; font-size: 1.1rem; }
+
+  footer {
+    background: var(--dark2);
+    border-top: 1px solid #2a1e0a;
+    text-align: center;
+    padding: 20px;
+    font-family: "Cinzel", serif;
+    font-size: 0.65rem;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+  footer a { color: var(--gold); text-decoration: none; }
+
+  @media (max-width: 600px) {
+    .card-inner { grid-template-columns: 48px 1fr; }
+    .card-lang { display: none; }
+    .card-num { font-size: 0.8rem; }
+    .hero-title { font-size: 5.2vw; white-space: nowrap; }
+  }
+
+  /* En-tête bannière TRANSMISSION */
+  .seasons { padding-top: 16px; }
+  .hero { padding: 0 0 32px; background: #0e0a04; }
+  .hero::before { display: none; }
+  .banner { position: relative; max-width: 1280px; margin: 0 auto; }
+  .banner img { display: block; width: 100%; height: auto; }
+  .banner::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, transparent 80%, #0e0a04 100%), linear-gradient(90deg, #0e0a04 0%, transparent 7%, transparent 93%, #0e0a04 100%); }
+  .hero-head { position: relative; padding: 0 16px; }
+  .hero-over { font-family: "Cinzel", serif; color: #cfc6b0; font-size: clamp(.8rem, 2.4vw, 1.1rem); letter-spacing: .08em; display: block; }
+  .hero-title { font-family: "Cinzel", serif; font-weight: 600; white-space: normal; }
+  .hero-big { display: block; font-size: clamp(2rem, 8.6vw, 5rem); letter-spacing: .06em; line-height: 1.15; }
+  .hero-learn { font-family: "Cinzel", serif; color: var(--parchment); font-size: clamp(.85rem, 2.3vw, 1.15rem); line-height: 1.7; margin-top: 8px; }
+  .hero-learn span { display: inline-block; margin: 0 12px; }
+  .hero-com { margin-top: 18px; font-size: 1.05rem; }
+  .hero-com a { color: var(--gold-light); }
+
+  /* Menu commun avec worldoftransmission.com */
+  .site-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 36px; padding: 16px 20px; background: #121212; border-bottom: 1px solid #3a2a10; }
+  .site-name { font-family: "Cinzel", serif; font-weight: 700; font-size: 1.15rem; color: var(--gold-light); text-decoration: none; }
+  .site-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 20px; }
+  .site-menu a { color: #e6dfcf; text-decoration: none; font-size: 1.08rem; padding: 7px 0; border-bottom: 2px solid transparent; }
+  .site-menu a:hover { color: var(--gold-light); }
+  .site-menu a[aria-current] { color: var(--gold-light); border-color: var(--gold); }
+  @media (max-width: 600px) { .site-top { padding: 12px 10px; } .site-menu { display: grid; grid-template-columns: auto auto; gap: 0 26px; justify-content: center; } }
+
+  /* Rubriques */
+  .rubriques { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 56px; padding: 22px 12px 20px; }
+  .rubrique { text-align: center; }
+  .rub-title { font-family: "Cinzel", serif; color: #e8d5a0; font-size: 1rem; margin-bottom: 10px; }
+  .rubriques .seasons { padding: 0; }
+  .season.soon { opacity: .75; border-style: dashed; }
+
+  .a-head { text-align: center; padding: 44px 20px 30px; border-bottom: 1px solid #3a2a10; }
+  .a-head h1 { font-family: "Cinzel", serif; font-weight: 600; color: #e8d5a0; font-size: clamp(1.8rem, 6vw, 3.2rem); line-height: 1.2; }
+  .a-head p { max-width: 680px; margin: 12px auto 0; font-size: 1.15rem; line-height: 1.5; }
+  .a-head .tr { color: #b8a880; font-style: italic; font-size: 1.05rem; }
+  .jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; padding: 16px 16px 0; font-size: 1.1rem; }
+  .jump a { color: var(--gold-light); padding: 5px 0; }
+  .a-search { display: block; width: min(420px, calc(100% - 32px)); margin: 18px auto 0; padding: 11px 16px; font: inherit; font-size: 1.1rem; color: #f5ecd7; background: #1a1008; border: 1px solid #6a5426; border-radius: 6px; }
+  .a-main { max-width: 1160px; margin: 0 auto; padding: 8px 20px 60px; }
+  .a-main h2 { font-family: "Cinzel", serif; font-weight: 600; color: #e8d5a0; font-size: 1.45rem; margin: 44px 0 4px; scroll-margin-top: 16px; }
+  .a-main .intro { color: #b8a880; font-size: 1.08rem; margin-bottom: 18px; }
+  .vids { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 26px 22px; list-style: none; }
+  .vids img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #1a1008; border-radius: 4px; }
+  .vids h3 { font-weight: 600; font-size: 1.2rem; line-height: 1.25; margin: 9px 0 3px; }
+  .vids h3 a { color: #f5ecd7; text-decoration: none; }
+  .vids h3 a:hover, .vids h3 a:focus { text-decoration: underline; }
+  .vids p { font-size: 1.05rem; line-height: 1.45; color: #cfc6b0; }
+  .vids p a { color: var(--gold-light); }
+  .vids .sens { color: #f0b8a8; }
+</style>
+<link rel="canonical" href="https://worldoftransmission.org/textes-1-archives-trefle-minotaure/">
+</head>
+<body>
+<header class="site-top">
+  <a class="site-name" href="https://worldoftransmission.com/">❤️ WoT – World of Transmission ♠️</a>
+  <nav class="site-menu" aria-label="Menu principal">
+    <a href="https://worldoftransmission.com/">🌀 Accueil</a>
+    <a href="https://worldoftransmission.com/accueil/ia-ma-complice/">🤍 IA, ma complice</a>
+    <a href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+    <a href="../" aria-current="true">🍀 Transmission</a>
+    <a href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+    <a href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+    <a href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+    <a href="https://www.facebook.com/trefleminotaure">✉️ Contact</a>
+  </nav>
+</header>
+
+
+<div class="a-head">
+  <h1>Archives<br>Univers de Trèfle Minotaure</h1>
+  <p>Avant de s’appeler Damon &amp; Betty Blue, le duo s’appelait Trèfle Minotaure. Retrouve ici ses chansons : les vidéos, et les textes à lire en trois langues.</p>
+  <p class="tr">Songs from the Trèfle Minotaure years, with videos and lyrics. · Las canciones de la época Trèfle Minotaure, con vídeos y letras.</p>
+</div>
+<nav class="rubriques" aria-label="Rubriques">
+  <div class="rubrique"><p class="rub-title">🎓 Pédagogique · Learn · Aprender</p>
+    <div class="seasons">
+      <a class="season" href="../">N° 1 · 2026<small>juin–déc. · Jun–Dec · jun–dic</small></a>
+      <a class="season" href="../2027-janvier-juin/">N° 2 · 2027<small>janv.–juin · Jan–Jun · ene–jun</small></a>
+    </div>
+  </div>
+  <div class="rubrique"><p class="rub-title">📜 Textes · Lyrics · Letras</p>
+    <div class="seasons">
+      <a class="season active" href="./" aria-current="page">N° 1 · Archives<small>Univers de Trèfle Minotaure</small></a>
+      <span class="season soon">N° 2 · 2027<small>dès janvier · from January · desde enero</small></span>
+    </div>
+  </div>
+</nav>
+<nav class="jump" aria-label="Classement par sous-titres"><a href="#trilingue">Sous-titres trilingues (9)</a><a href="#bilingue">Sous-titres bilingues (40)</a><a href="#francais">Sous-titres en français (25)</a><a href="#sans">Sans sous-titres ou à préciser (27)</a><a href="#sorties">Nouvelles sorties (2)</a><a href="#autour">Autour des chansons (2)</a></nav>
+<input class="a-search" id="q" type="search" aria-label="Rechercher une chanson" placeholder="Rechercher · Search · Buscar">
+<main class="a-main">
+<section id="trilingue">
+<h2>Sous-titres trilingues</h2>
+<p class="intro">9 vidéos. Trois langues à l’écran en même temps.</p>
+<ul class="vids">
+<li data-t="dreams wear the same face les rêves portent le même visage dreams wear the same face los sueños llevan el mismo rostro"><a href="https://www.youtube.com/watch?v=sl8otqa-Hwc" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/sl8otqa-Hwc/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=sl8otqa-Hwc">Dreams Wear the Same Face</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais, vietnamien<br>Paroles : <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-fr.html" aria-label="Les rêves portent le même visage, paroles en français">FR</a> · <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-en.html" aria-label="Dreams Wear the Same Face, paroles en anglais">EN</a> · <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-es.html" aria-label="Los sueños llevan el mismo rostro, paroles en espagnol">ES</a></p></li>
+<li data-t="papá noel no tiene nombre le père noël est anonyme santa claus is anonymous papá noel es anónimo"><a href="https://www.youtube.com/watch?v=4lJAtMSyWY4" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/4lJAtMSyWY4/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=4lJAtMSyWY4">Papá Noel no tiene nombre</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, anglais, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-fr.html" aria-label="Le Père Noël est anonyme, paroles en français">FR</a> · <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-en.html" aria-label="Santa Claus Is Anonymous, paroles en anglais">EN</a> · <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-es.html" aria-label="Papá Noel es anónimo, paroles en espagnol">ES</a></p></li>
+<li data-t="santa claus is anonymous le père noël est anonyme santa claus is anonymous papá noel es anónimo"><a href="https://www.youtube.com/watch?v=W84tMObWfd0" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/W84tMObWfd0/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=W84tMObWfd0">Santa Claus Is Anonymous</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-fr.html" aria-label="Le Père Noël est anonyme, paroles en français">FR</a> · <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-en.html" aria-label="Santa Claus Is Anonymous, paroles en anglais">EN</a> · <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-es.html" aria-label="Papá Noel es anónimo, paroles en espagnol">ES</a></p></li>
+<li data-t="¿de quién es la culpa? à qui la faute ? whose fault is it? ¿de quién es la culpa?"><a href="https://www.youtube.com/watch?v=jG9-SnGRxBw" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/jG9-SnGRxBw/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=jG9-SnGRxBw">¿De quién es la culpa?</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, anglais, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../030%20A%20qui%20la%20faute/paroles-fr.html" aria-label="À qui la faute ?, paroles en français">FR</a> · <a href="../030%20A%20qui%20la%20faute/paroles-en.html" aria-label="Whose Fault Is It?, paroles en anglais">EN</a> · <a href="../030%20A%20qui%20la%20faute/paroles-es.html" aria-label="¿De quién es la culpa?, paroles en espagnol">ES</a></p></li>
+<li data-t="white house maison blanche white house casa blanca"><a href="https://www.youtube.com/watch?v=vVG_W0XRMDA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/vVG_W0XRMDA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=vVG_W0XRMDA">White House</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../032%20Maison%20Blanche/paroles-fr.html" aria-label="Maison Blanche, paroles en français">FR</a> · <a href="../032%20Maison%20Blanche/paroles-en.html" aria-label="White House, paroles en anglais">EN</a> · <a href="../032%20Maison%20Blanche/paroles-es.html" aria-label="Casa Blanca, paroles en espagnol">ES</a></p></li>
+<li data-t="casa blanca maison blanche white house casa blanca"><a href="https://www.youtube.com/watch?v=i2DVeI3GATQ" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/i2DVeI3GATQ/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=i2DVeI3GATQ">Casa Blanca</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, anglais, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../032%20Maison%20Blanche/paroles-fr.html" aria-label="Maison Blanche, paroles en français">FR</a> · <a href="../032%20Maison%20Blanche/paroles-en.html" aria-label="White House, paroles en anglais">EN</a> · <a href="../032%20Maison%20Blanche/paroles-es.html" aria-label="Casa Blanca, paroles en espagnol">ES</a></p></li>
+<li data-t="à qui la faute ? à qui la faute ? whose fault is it? ¿de quién es la culpa?"><a href="https://www.youtube.com/watch?v=_-zt6c9XFkM" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/_-zt6c9XFkM/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=_-zt6c9XFkM">À qui la faute ?</a></h3>
+<p>Chanson en français<br>Sous-titres : français, anglais, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../030%20A%20qui%20la%20faute/paroles-fr.html" aria-label="À qui la faute ?, paroles en français">FR</a> · <a href="../030%20A%20qui%20la%20faute/paroles-en.html" aria-label="Whose Fault Is It?, paroles en anglais">EN</a> · <a href="../030%20A%20qui%20la%20faute/paroles-es.html" aria-label="¿De quién es la culpa?, paroles en espagnol">ES</a></p></li>
+<li data-t="écrans of the life de la noche écrans of the life de la noche écrans of the life de la noche écrans of the life de la noche"><a href="https://www.youtube.com/watch?v=EdgBH3az0ro" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/EdgBH3az0ro/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=EdgBH3az0ro">Écrans of the Life de la Noche</a></h3>
+<p>Chanson en trois langues<br>Sous-titres : français, anglais, espagnol<br>Paroles : <a href="../025%20ecrans%20of%20the%20life%20de%20la%20noche/paroles-fr.html" aria-label="Écrans of the Life de la Noche, paroles en français">FR</a> · <a href="../025%20ecrans%20of%20the%20life%20de%20la%20noche/paroles-en.html" aria-label="Écrans of the Life de la Noche, paroles en anglais">EN</a> · <a href="../025%20ecrans%20of%20the%20life%20de%20la%20noche/paroles-es.html" aria-label="Écrans of the Life de la Noche, paroles en espagnol">ES</a></p></li>
+<li data-t="maison blanche maison blanche white house casa blanca"><a href="https://www.youtube.com/watch?v=qUxhkNqhSFA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/qUxhkNqhSFA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=qUxhkNqhSFA">Maison Blanche</a></h3>
+<p>Chanson en français<br>Sous-titres : français, anglais, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../032%20Maison%20Blanche/paroles-fr.html" aria-label="Maison Blanche, paroles en français">FR</a> · <a href="../032%20Maison%20Blanche/paroles-en.html" aria-label="White House, paroles en anglais">EN</a> · <a href="../032%20Maison%20Blanche/paroles-es.html" aria-label="Casa Blanca, paroles en espagnol">ES</a></p></li>
+</ul>
+</section>
+<section id="bilingue">
+<h2>Sous-titres bilingues</h2>
+<p class="intro">40 vidéos. Le français accompagné d’une autre langue.</p>
+<ul class="vids">
+<li data-t="shadow of the city ombres des villes shadow of the city sombras de la ciudad"><a href="https://www.youtube.com/watch?v=kDlPhZKaiyo" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/kDlPhZKaiyo/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=kDlPhZKaiyo">Shadow of the city</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../001%20ombres%20des%20villes/paroles-fr.html" aria-label="Ombres des villes, paroles en français">FR</a> · <a href="../001%20ombres%20des%20villes/paroles-en.html" aria-label="Shadow of the City, paroles en anglais">EN</a> · <a href="../001%20ombres%20des%20villes/paroles-es.html" aria-label="Sombras de la ciudad, paroles en espagnol">ES</a></p></li>
+<li data-t="amor prohibido en téhéran amour interdit à téhéran forbidden love in tehran amor prohibido en teherán"><a href="https://www.youtube.com/watch?v=2j5H1b7WoEA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/2j5H1b7WoEA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=2j5H1b7WoEA">Amor Prohibido en Téhéran</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-fr.html" aria-label="Amour interdit à Téhéran, paroles en français">FR</a> · <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-en.html" aria-label="Forbidden Love in Tehran, paroles en anglais">EN</a> · <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-es.html" aria-label="Amor prohibido en Teherán, paroles en espagnol">ES</a></p></li>
+<li data-t="sombra de la ciudad ombres des villes shadow of the city sombras de la ciudad"><a href="https://www.youtube.com/watch?v=Qoms8DznRQs" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Qoms8DznRQs/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=Qoms8DznRQs">Sombra de la Ciudad</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../001%20ombres%20des%20villes/paroles-fr.html" aria-label="Ombres des villes, paroles en français">FR</a> · <a href="../001%20ombres%20des%20villes/paroles-en.html" aria-label="Shadow of the City, paroles en anglais">EN</a> · <a href="../001%20ombres%20des%20villes/paroles-es.html" aria-label="Sombras de la ciudad, paroles en espagnol">ES</a></p></li>
+<li data-t="you see dad tu vois papa (l&#x27;héritage du vice) you see, dad (the legacy of vice) ¿ves, papá? (la herencia del vicio)"><a href="https://www.youtube.com/watch?v=A1YtwxpeKrI" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/A1YtwxpeKrI/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=A1YtwxpeKrI">You see dad</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../003%20tu%20vois%20papa/paroles-fr.html" aria-label="Tu vois papa (L&#x27;héritage du vice), paroles en français">FR</a> · <a href="../003%20tu%20vois%20papa/paroles-en.html" aria-label="You See, Dad (The Legacy of Vice), paroles en anglais">EN</a> · <a href="../003%20tu%20vois%20papa/paroles-es.html" aria-label="¿Ves, papá? (La herencia del vicio), paroles en espagnol">ES</a></p></li>
+<li data-t="¿lo ves, papá? tu vois papa (l&#x27;héritage du vice) you see, dad (the legacy of vice) ¿ves, papá? (la herencia del vicio)"><a href="https://www.youtube.com/watch?v=sLjgVFIEISY" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/sLjgVFIEISY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=sLjgVFIEISY">¿Lo ves, papá?</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../003%20tu%20vois%20papa/paroles-fr.html" aria-label="Tu vois papa (L&#x27;héritage du vice), paroles en français">FR</a> · <a href="../003%20tu%20vois%20papa/paroles-en.html" aria-label="You See, Dad (The Legacy of Vice), paroles en anglais">EN</a> · <a href="../003%20tu%20vois%20papa/paroles-es.html" aria-label="¿Ves, papá? (La herencia del vicio), paroles en espagnol">ES</a></p></li>
+<li data-t="forbidden love in tehran amour interdit à téhéran forbidden love in tehran amor prohibido en teherán"><a href="https://www.youtube.com/watch?v=bS4qf1isz-A" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/bS4qf1isz-A/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=bS4qf1isz-A">Forbidden Love in Tehran</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-fr.html" aria-label="Amour interdit à Téhéran, paroles en français">FR</a> · <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-en.html" aria-label="Forbidden Love in Tehran, paroles en anglais">EN</a> · <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-es.html" aria-label="Amor prohibido en Teherán, paroles en espagnol">ES</a></p></li>
+<li data-t="el amor… no guerra l&#x27;amour... pas la guerre love... not war amor... no guerra"><a href="https://www.youtube.com/watch?v=wgYc83RNRgI" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/wgYc83RNRgI/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=wgYc83RNRgI">El amor… No Guerra</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-fr.html" aria-label="L&#x27;amour... pas la guerre, paroles en français">FR</a> · <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-en.html" aria-label="Love... Not War, paroles en anglais">EN</a> · <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-es.html" aria-label="Amor... no guerra, paroles en espagnol">ES</a></p></li>
+<li data-t="the last journey le dernier voyage the last journey el último viaje"><a href="https://www.youtube.com/watch?v=FWmvl07RVS4" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/FWmvl07RVS4/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=FWmvl07RVS4">The Last Journey</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../006%20le%20dernier%20voyage/paroles-fr.html" aria-label="Le dernier voyage, paroles en français">FR</a> · <a href="../006%20le%20dernier%20voyage/paroles-en.html" aria-label="The Last Journey, paroles en anglais">EN</a> · <a href="../006%20le%20dernier%20voyage/paroles-es.html" aria-label="El último viaje, paroles en espagnol">ES</a></p></li>
+<li data-t="adicción / contra-adicción addiction contre addiction addiction against addiction adicción contra adicción"><a href="https://www.youtube.com/watch?v=xvuGEhzjAWA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/xvuGEhzjAWA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=xvuGEhzjAWA">Adicción / Contra-adicción</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../004%20addiction%20contre%20addiction/paroles-fr.html" aria-label="Addiction contre addiction, paroles en français">FR</a> · <a href="../004%20addiction%20contre%20addiction/paroles-en.html" aria-label="Addiction Against Addiction, paroles en anglais">EN</a> · <a href="../004%20addiction%20contre%20addiction/paroles-es.html" aria-label="Adicción contra adicción, paroles en espagnol">ES</a></p></li>
+<li data-t="addiction against addiction addiction contre addiction addiction against addiction adicción contra adicción"><a href="https://www.youtube.com/watch?v=74h-EiQkaXA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/74h-EiQkaXA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=74h-EiQkaXA">Addiction Against Addiction</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../004%20addiction%20contre%20addiction/paroles-fr.html" aria-label="Addiction contre addiction, paroles en français">FR</a> · <a href="../004%20addiction%20contre%20addiction/paroles-en.html" aria-label="Addiction Against Addiction, paroles en anglais">EN</a> · <a href="../004%20addiction%20contre%20addiction/paroles-es.html" aria-label="Adicción contra adicción, paroles en espagnol">ES</a></p></li>
+<li data-t="25 años después — parte 3 25 ans après — partie 3 25 years later — part 3 25 años después — parte 3"><a href="https://www.youtube.com/watch?v=7txi6nRyOkI" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/7txi6nRyOkI/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=7txi6nRyOkI">25 Años Después — Parte 3</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br>Paroles : <a href="../012%20part%203%2025%20ans%20apres/paroles-fr.html" aria-label="25 ans après — Partie 3, paroles en français">FR</a> · <a href="../012%20part%203%2025%20ans%20apres/paroles-en.html" aria-label="25 Years Later — Part 3, paroles en anglais">EN</a> · <a href="../012%20part%203%2025%20ans%20apres/paroles-es.html" aria-label="25 años después — Parte 3, paroles en espagnol">ES</a></p></li>
+<li data-t="dark lullaby berceuse noire dark lullaby canción de cuna oscura"><a href="https://www.youtube.com/watch?v=aEkN-hP295Y" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/aEkN-hP295Y/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=aEkN-hP295Y">Dark Lullaby</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br>Paroles : <a href="../007%20berceuse%20noire/paroles-fr.html" aria-label="Berceuse noire, paroles en français">FR</a> · <a href="../007%20berceuse%20noire/paroles-en.html" aria-label="Dark Lullaby, paroles en anglais">EN</a> · <a href="../007%20berceuse%20noire/paroles-es.html" aria-label="Canción de cuna oscura, paroles en espagnol">ES</a></p></li>
+<li data-t="la mano tendida — parte 2 la main tendue — partie 2 the helping hand — part 2 la mano tendida — parte 2"><a href="https://www.youtube.com/watch?v=BZbCsnt4UFI" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/BZbCsnt4UFI/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=BZbCsnt4UFI">La Mano Tendida — Parte 2</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br>Paroles : <a href="../011%20part%202%20la%20main%20tendue/paroles-fr.html" aria-label="La main tendue — Partie 2, paroles en français">FR</a> · <a href="../011%20part%202%20la%20main%20tendue/paroles-en.html" aria-label="The Helping Hand — Part 2, paroles en anglais">EN</a> · <a href="../011%20part%202%20la%20main%20tendue/paroles-es.html" aria-label="La mano tendida — Parte 2, paroles en espagnol">ES</a></p></li>
+<li data-t="25 years later — part 3 25 ans après — partie 3 25 years later — part 3 25 años después — parte 3"><a href="https://www.youtube.com/watch?v=N1v1-xwb7_I" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/N1v1-xwb7_I/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=N1v1-xwb7_I">25 Years Later — Part 3</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br>Paroles : <a href="../012%20part%203%2025%20ans%20apres/paroles-fr.html" aria-label="25 ans après — Partie 3, paroles en français">FR</a> · <a href="../012%20part%203%2025%20ans%20apres/paroles-en.html" aria-label="25 Years Later — Part 3, paroles en anglais">EN</a> · <a href="../012%20part%203%2025%20ans%20apres/paroles-es.html" aria-label="25 años después — Parte 3, paroles en espagnol">ES</a></p></li>
+<li data-t="gangsta paraíso escolar gangsta paradis scolaire school gangsta paradise paraíso gangsta escolar"><a href="https://www.youtube.com/watch?v=1UtNUQjXoiw" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/1UtNUQjXoiw/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=1UtNUQjXoiw">Gangsta Paraíso Escolar</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../008%20gansta%20paradis%20scolaire/paroles-fr.html" aria-label="Gangsta paradis scolaire, paroles en français">FR</a> · <a href="../008%20gansta%20paradis%20scolaire/paroles-en.html" aria-label="School Gangsta Paradise, paroles en anglais">EN</a> · <a href="../008%20gansta%20paradis%20scolaire/paroles-es.html" aria-label="Paraíso gangsta escolar, paroles en espagnol">ES</a></p></li>
+<li data-t="the labyrinth’s oath — part 1 le serment du labyrinthe — partie 1 the labyrinth&#x27;s oath — part 1 el juramento del laberinto — parte 1"><a href="https://www.youtube.com/watch?v=gdzuCfmE7Rs" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/gdzuCfmE7Rs/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=gdzuCfmE7Rs">The Labyrinth’s Oath — Part 1</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br>Paroles : <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-fr.html" aria-label="Le serment du labyrinthe — Partie 1, paroles en français">FR</a> · <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-en.html" aria-label="The Labyrinth&#x27;s Oath — Part 1, paroles en anglais">EN</a> · <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-es.html" aria-label="El juramento del laberinto — Parte 1, paroles en espagnol">ES</a></p></li>
+<li data-t="el último viaje le dernier voyage the last journey el último viaje"><a href="https://www.youtube.com/watch?v=4GkFajebT5A" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/4GkFajebT5A/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=4GkFajebT5A">El último viaje</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../006%20le%20dernier%20voyage/paroles-fr.html" aria-label="Le dernier voyage, paroles en français">FR</a> · <a href="../006%20le%20dernier%20voyage/paroles-en.html" aria-label="The Last Journey, paroles en anglais">EN</a> · <a href="../006%20le%20dernier%20voyage/paroles-es.html" aria-label="El último viaje, paroles en espagnol">ES</a></p></li>
+<li data-t="the hand reaching out — part 2 la main tendue — partie 2 the helping hand — part 2 la mano tendida — parte 2"><a href="https://www.youtube.com/watch?v=b3kEWFYn0ng" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/b3kEWFYn0ng/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=b3kEWFYn0ng">The Hand Reaching Out — Part 2</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br>Paroles : <a href="../011%20part%202%20la%20main%20tendue/paroles-fr.html" aria-label="La main tendue — Partie 2, paroles en français">FR</a> · <a href="../011%20part%202%20la%20main%20tendue/paroles-en.html" aria-label="The Helping Hand — Part 2, paroles en anglais">EN</a> · <a href="../011%20part%202%20la%20main%20tendue/paroles-es.html" aria-label="La mano tendida — Parte 2, paroles en espagnol">ES</a></p></li>
+<li data-t="beneath the ashes sous les cendres under the ashes bajo las cenizas"><a href="https://www.youtube.com/watch?v=Y6JcEvEHx5A" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Y6JcEvEHx5A/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=Y6JcEvEHx5A">Beneath the Ashes</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../013%20sous%20les%20cendres/paroles-fr.html" aria-label="Sous les cendres, paroles en français">FR</a> · <a href="../013%20sous%20les%20cendres/paroles-en.html" aria-label="Under the Ashes, paroles en anglais">EN</a> · <a href="../013%20sous%20les%20cendres/paroles-es.html" aria-label="Bajo las cenizas, paroles en espagnol">ES</a></p></li>
+<li data-t="bajo las cenizas sous les cendres under the ashes bajo las cenizas"><a href="https://www.youtube.com/watch?v=g-1vClJ0NGU" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/g-1vClJ0NGU/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=g-1vClJ0NGU">Bajo las Cenizas</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../013%20sous%20les%20cendres/paroles-fr.html" aria-label="Sous les cendres, paroles en français">FR</a> · <a href="../013%20sous%20les%20cendres/paroles-en.html" aria-label="Under the Ashes, paroles en anglais">EN</a> · <a href="../013%20sous%20les%20cendres/paroles-es.html" aria-label="Bajo las cenizas, paroles en espagnol">ES</a></p></li>
+<li data-t="las cicatrices del vacío les cicatrices du vide the scars of the void las cicatrices del vacío"><a href="https://www.youtube.com/watch?v=-Mk4SCQnGu4" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/-Mk4SCQnGu4/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=-Mk4SCQnGu4">Las cicatrices del vacío</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../014%20les%20cicatrices%20du%20vide/paroles-fr.html" aria-label="Les cicatrices du vide, paroles en français">FR</a> · <a href="../014%20les%20cicatrices%20du%20vide/paroles-en.html" aria-label="The Scars of the Void, paroles en anglais">EN</a> · <a href="../014%20les%20cicatrices%20du%20vide/paroles-es.html" aria-label="Las cicatrices del vacío, paroles en espagnol">ES</a></p></li>
+<li data-t="borders of ash frontières de cendre borders of ash fronteras de ceniza"><a href="https://www.youtube.com/watch?v=moV4UXpJF4A" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/moV4UXpJF4A/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=moV4UXpJF4A">Borders of Ash</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../015%20Frontieres%20de%20cendre/paroles-fr.html" aria-label="Frontières de cendre, paroles en français">FR</a> · <a href="../015%20Frontieres%20de%20cendre/paroles-en.html" aria-label="Borders of Ash, paroles en anglais">EN</a> · <a href="../015%20Frontieres%20de%20cendre/paroles-es.html" aria-label="Fronteras de ceniza, paroles en espagnol">ES</a></p></li>
+<li data-t="vi bajo un velo... ya no hay luz sous le voile, la lumière i saw beneath a veil... no more light vi bajo un velo... ya no hay luz"><a href="https://www.youtube.com/watch?v=W1AmVQH6Wys" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/W1AmVQH6Wys/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=W1AmVQH6Wys">Vi bajo un velo... Ya no hay luz</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-fr.html" aria-label="Sous le voile, la lumière, paroles en français">FR</a> · <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-en.html" aria-label="I Saw Beneath a Veil... No More Light, paroles en anglais">EN</a> · <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-es.html" aria-label="Vi bajo un velo... Ya no hay luz, paroles en espagnol">ES</a></p></li>
+<li data-t="saw beneath a veil... no more light sous le voile, la lumière i saw beneath a veil... no more light vi bajo un velo... ya no hay luz"><a href="https://www.youtube.com/watch?v=zkxwOSxCjsw" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/zkxwOSxCjsw/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=zkxwOSxCjsw">Saw Beneath a Veil... No More Light</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-fr.html" aria-label="Sous le voile, la lumière, paroles en français">FR</a> · <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-en.html" aria-label="I Saw Beneath a Veil... No More Light, paroles en anglais">EN</a> · <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-es.html" aria-label="Vi bajo un velo... Ya no hay luz, paroles en espagnol">ES</a></p></li>
+<li data-t="empastado — el sistema no perdona plombé — le système a la dent dure weighed down — the system dies hard agobiado — el sistema es duro de matar"><a href="https://www.youtube.com/watch?v=nTCket0dDE0" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/nTCket0dDE0/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=nTCket0dDE0">Empastado — El sistema no perdona</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br>Paroles : <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-fr.html" aria-label="Plombé — Le système a la dent dure, paroles en français">FR</a> · <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-en.html" aria-label="Weighed Down — The System Dies Hard, paroles en anglais">EN</a> · <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-es.html" aria-label="Agobiado — El sistema es duro de matar, paroles en espagnol">ES</a></p></li>
+<li data-t="bonnie &amp; clyde — children of the system bonnie and clyde — les enfants du système (version blues-rock) bonnie and clyde — children of the system (blues-rock version) bonnie y clyde — los hijos del sistema (versión blues-rock)"><a href="https://www.youtube.com/watch?v=jJruwfm9sA4" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/jJruwfm9sA4/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=jJruwfm9sA4">Bonnie &amp; Clyde — Children of the System</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-fr.html" aria-label="Bonnie and Clyde — Les enfants du système (version blues-rock), paroles en français">FR</a> · <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-en.html" aria-label="Bonnie and Clyde — Children of the System (Blues-Rock Version), paroles en anglais">EN</a> · <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-es.html" aria-label="Bonnie y Clyde — Los hijos del sistema (versión blues-rock), paroles en espagnol">ES</a></p></li>
+<li data-t="bonnie &amp; clyde — hijos del sistema bonnie and clyde — les enfants du système (version blues-rock) bonnie and clyde — children of the system (blues-rock version) bonnie y clyde — los hijos del sistema (versión blues-rock)"><a href="https://www.youtube.com/watch?v=9I2aUZ_mLPA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/9I2aUZ_mLPA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=9I2aUZ_mLPA">Bonnie &amp; Clyde — Hijos del Sistema</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-fr.html" aria-label="Bonnie and Clyde — Les enfants du système (version blues-rock), paroles en français">FR</a> · <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-en.html" aria-label="Bonnie and Clyde — Children of the System (Blues-Rock Version), paroles en anglais">EN</a> · <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-es.html" aria-label="Bonnie y Clyde — Los hijos del sistema (versión blues-rock), paroles en espagnol">ES</a></p></li>
+<li data-t="11-m — ghosts of atocha, version de 4:55 11m — le fantôme d&#x27;atocha 11m — ghost of atocha 11m — el fantasma de atocha"><a href="https://www.youtube.com/watch?v=QEh5W0VOQEU" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/QEh5W0VOQEU/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=QEh5W0VOQEU">11-M — Ghosts of Atocha, version de 4:55</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-fr.html" aria-label="11M — Le fantôme d&#x27;Atocha, paroles en français">FR</a> · <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-en.html" aria-label="11M — Ghost of Atocha, paroles en anglais">EN</a> · <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-es.html" aria-label="11M — El fantasma de Atocha, paroles en espagnol">ES</a></p></li>
+<li data-t="11-m — ghosts of atocha, version de 4:57 11m — le fantôme d&#x27;atocha 11m — ghost of atocha 11m — el fantasma de atocha"><a href="https://www.youtube.com/watch?v=aMxQ4QbdItU" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/aMxQ4QbdItU/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=aMxQ4QbdItU">11-M — Ghosts of Atocha, version de 4:57</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-fr.html" aria-label="11M — Le fantôme d&#x27;Atocha, paroles en français">FR</a> · <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-en.html" aria-label="11M — Ghost of Atocha, paroles en anglais">EN</a> · <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-es.html" aria-label="11M — El fantasma de Atocha, paroles en espagnol">ES</a></p></li>
+<li data-t="drill &amp; bill plombé — le système a la dent dure weighed down — the system dies hard agobiado — el sistema es duro de matar"><a href="https://www.youtube.com/watch?v=a5eSlZZxOnc" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/a5eSlZZxOnc/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=a5eSlZZxOnc">Drill &amp; Bill</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br>Paroles : <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-fr.html" aria-label="Plombé — Le système a la dent dure, paroles en français">FR</a> · <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-en.html" aria-label="Weighed Down — The System Dies Hard, paroles en anglais">EN</a> · <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-es.html" aria-label="Agobiado — El sistema es duro de matar, paroles en espagnol">ES</a></p></li>
+<li data-t="the murmur of the silenced le mur(mur) des silencieux the mur(mur) of the silenced el mur(mullo) de los que callan"><a href="https://www.youtube.com/watch?v=HvnUtn2vFyk" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/HvnUtn2vFyk/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=HvnUtn2vFyk">The Murmur of the Silenced</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-fr.html" aria-label="Le mur(mur) des silencieux, paroles en français">FR</a> · <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-en.html" aria-label="The Mur(mur) of the Silenced, paroles en anglais">EN</a> · <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-es.html" aria-label="El mur(mullo) de los que callan, paroles en espagnol">ES</a></p></li>
+<li data-t="where are you, you, you, my roof? où es-tu, toi, toi, mon toit ? where are you, you, you, my roof? ¿dónde estás, tú, tú, mi techo?"><a href="https://www.youtube.com/watch?v=uaE0ymj9N1g" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/uaE0ymj9N1g/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=uaE0ymj9N1g">Where Are You, You, You, My Roof?</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-fr.html" aria-label="Où es-tu, toi, toi, mon toit ?, paroles en français">FR</a> · <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-en.html" aria-label="Where Are You, You, You, My Roof?, paroles en anglais">EN</a> · <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-es.html" aria-label="¿Dónde estás, tú, tú, mi techo?, paroles en espagnol">ES</a></p></li>
+<li data-t="el murmullo de los que callan le mur(mur) des silencieux the mur(mur) of the silenced el mur(mullo) de los que callan"><a href="https://www.youtube.com/watch?v=TIaCuqyqQXY" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/TIaCuqyqQXY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=TIaCuqyqQXY">El murmullo de los que callan</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-fr.html" aria-label="Le mur(mur) des silencieux, paroles en français">FR</a> · <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-en.html" aria-label="The Mur(mur) of the Silenced, paroles en anglais">EN</a> · <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-es.html" aria-label="El mur(mullo) de los que callan, paroles en espagnol">ES</a></p></li>
+<li data-t="ziin — like bob marley ziin — comme bob marley ziin — like bob marley ziin — como bob marley"><a href="https://www.youtube.com/watch?v=yQMSLPMivKE" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/yQMSLPMivKE/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=yQMSLPMivKE">Ziin — Like Bob Marley</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../023%20ziin%20comme%20bob%20marley/paroles-fr.html" aria-label="Ziin — Comme Bob Marley, paroles en français">FR</a> · <a href="../023%20ziin%20comme%20bob%20marley/paroles-en.html" aria-label="Ziin — Like Bob Marley, paroles en anglais">EN</a> · <a href="../023%20ziin%20comme%20bob%20marley/paroles-es.html" aria-label="Ziin — Como Bob Marley, paroles en espagnol">ES</a></p></li>
+<li data-t="hagamos un mundo mejor faites-en un monde bon — partie 1 make it a better world — part 1 hagamos un mundo mejor — parte 1"><a href="https://www.youtube.com/watch?v=9O7ZKExO8_4" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/9O7ZKExO8_4/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=9O7ZKExO8_4">Hagamos un mundo mejor</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br>Paroles : <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-fr.html" aria-label="Faites-en un monde bon — Partie 1, paroles en français">FR</a> · <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-en.html" aria-label="Make It a Better World — Part 1, paroles en anglais">EN</a> · <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-es.html" aria-label="Hagamos un mundo mejor — Parte 1, paroles en espagnol">ES</a></p></li>
+<li data-t="seis pequeños puntos (louis braille) six points de lumière six points of light seis puntos de luz"><a href="https://www.youtube.com/watch?v=Bb15_fXxqqM" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Bb15_fXxqqM/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=Bb15_fXxqqM">Seis pequeños puntos (Louis Braille)</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br>Paroles : <a href="../027%20six%20points%20de%20lumiere/paroles-fr.html" aria-label="Six points de lumière, paroles en français">FR</a> · <a href="../027%20six%20points%20de%20lumiere/paroles-en.html" aria-label="Six Points of Light, paroles en anglais">EN</a> · <a href="../027%20six%20points%20de%20lumiere/paroles-es.html" aria-label="Seis puntos de luz, paroles en espagnol">ES</a></p></li>
+<li data-t="make it a better world (live) faites-en un monde bon — partie 1 make it a better world — part 1 hagamos un mundo mejor — parte 1"><a href="https://www.youtube.com/watch?v=Q3vVzxtjjx0" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Q3vVzxtjjx0/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=Q3vVzxtjjx0">Make It a Better World (live)</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br>Paroles : <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-fr.html" aria-label="Faites-en un monde bon — Partie 1, paroles en français">FR</a> · <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-en.html" aria-label="Make It a Better World — Part 1, paroles en anglais">EN</a> · <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-es.html" aria-label="Hagamos un mundo mejor — Parte 1, paroles en espagnol">ES</a></p></li>
+<li data-t="los zapatos del silencio les chaussures du silence the shoes of silence los zapatos del silencio"><a href="https://www.youtube.com/watch?v=rvs3KWYHsT8" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/rvs3KWYHsT8/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=rvs3KWYHsT8">Los zapatos del silencio</a></h3>
+<p>Chanson en espagnol<br>Sous-titres : français, espagnol<br>Paroles : <a href="../026%20les%20chaussures%20du%20silence/paroles-fr.html" aria-label="Les chaussures du silence, paroles en français">FR</a> · <a href="../026%20les%20chaussures%20du%20silence/paroles-en.html" aria-label="The Shoes of Silence, paroles en anglais">EN</a> · <a href="../026%20les%20chaussures%20du%20silence/paroles-es.html" aria-label="Los zapatos del silencio, paroles en espagnol">ES</a></p></li>
+<li data-t="six little dots (louis braille) six points de lumière six points of light seis puntos de luz"><a href="https://www.youtube.com/watch?v=TH8lQ6QUB4Y" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/TH8lQ6QUB4Y/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=TH8lQ6QUB4Y">Six Little Dots (Louis Braille)</a></h3>
+<p>Chanson en anglais<br>Sous-titres : français, anglais<br>Paroles : <a href="../027%20six%20points%20de%20lumiere/paroles-fr.html" aria-label="Six points de lumière, paroles en français">FR</a> · <a href="../027%20six%20points%20de%20lumiere/paroles-en.html" aria-label="Six Points of Light, paroles en anglais">EN</a> · <a href="../027%20six%20points%20de%20lumiere/paroles-es.html" aria-label="Seis puntos de luz, paroles en espagnol">ES</a></p></li>
+<li data-t="les passerelles solidaires "><a href="https://www.youtube.com/watch?v=Q98j-z0XlgY" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Q98j-z0XlgY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=Q98j-z0XlgY">Les Passerelles solidaires</a></h3>
+<p>Chanson en français<br>Sous-titres : français, néerlandais<br>Paroles à venir</p></li>
+</ul>
+</section>
+<section id="francais">
+<h2>Sous-titres en français</h2>
+<p class="intro">25 vidéos. Le texte français à l’écran.</p>
+<ul class="vids">
+<li data-t="amour interdit à téhéran amour interdit à téhéran forbidden love in tehran amor prohibido en teherán"><a href="https://www.youtube.com/watch?v=iJbx0iw4rW8" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/iJbx0iw4rW8/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=iJbx0iw4rW8">Amour Interdit à Téhéran</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-fr.html" aria-label="Amour interdit à Téhéran, paroles en français">FR</a> · <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-en.html" aria-label="Forbidden Love in Tehran, paroles en anglais">EN</a> · <a href="../002%20Amour%20interdit%20a%20t%C3%A9h%C3%A9ran/paroles-es.html" aria-label="Amor prohibido en Teherán, paroles en espagnol">ES</a></p></li>
+<li data-t="tu vois papa (l&#x27;héritage du vice) tu vois papa (l&#x27;héritage du vice) you see, dad (the legacy of vice) ¿ves, papá? (la herencia del vicio)"><a href="https://www.youtube.com/watch?v=h5wvTj_KXaE" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/h5wvTj_KXaE/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=h5wvTj_KXaE">Tu vois papa (L&#x27;héritage du vice)</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../003%20tu%20vois%20papa/paroles-fr.html" aria-label="Tu vois papa (L&#x27;héritage du vice), paroles en français">FR</a> · <a href="../003%20tu%20vois%20papa/paroles-en.html" aria-label="You See, Dad (The Legacy of Vice), paroles en anglais">EN</a> · <a href="../003%20tu%20vois%20papa/paroles-es.html" aria-label="¿Ves, papá? (La herencia del vicio), paroles en espagnol">ES</a></p></li>
+<li data-t="ombre des villes ombres des villes shadow of the city sombras de la ciudad"><a href="https://www.youtube.com/watch?v=IjCP-fqf0yc" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/IjCP-fqf0yc/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=IjCP-fqf0yc">Ombre des Villes</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../001%20ombres%20des%20villes/paroles-fr.html" aria-label="Ombres des villes, paroles en français">FR</a> · <a href="../001%20ombres%20des%20villes/paroles-en.html" aria-label="Shadow of the City, paroles en anglais">EN</a> · <a href="../001%20ombres%20des%20villes/paroles-es.html" aria-label="Sombras de la ciudad, paroles en espagnol">ES</a></p></li>
+<li data-t="addiction / contre-addiction addiction contre addiction addiction against addiction adicción contra adicción"><a href="https://www.youtube.com/watch?v=-D0UAqhpMBY" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/-D0UAqhpMBY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=-D0UAqhpMBY">Addiction / Contre-addiction</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../004%20addiction%20contre%20addiction/paroles-fr.html" aria-label="Addiction contre addiction, paroles en français">FR</a> · <a href="../004%20addiction%20contre%20addiction/paroles-en.html" aria-label="Addiction Against Addiction, paroles en anglais">EN</a> · <a href="../004%20addiction%20contre%20addiction/paroles-es.html" aria-label="Adicción contra adicción, paroles en espagnol">ES</a></p></li>
+<li data-t="le dernier voyage (réinventé) le dernier voyage the last journey el último viaje"><a href="https://www.youtube.com/watch?v=5QF2Ha_FEuY" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/5QF2Ha_FEuY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=5QF2Ha_FEuY">Le dernier voyage (réinventé)</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../006%20le%20dernier%20voyage/paroles-fr.html" aria-label="Le dernier voyage, paroles en français">FR</a> · <a href="../006%20le%20dernier%20voyage/paroles-en.html" aria-label="The Last Journey, paroles en anglais">EN</a> · <a href="../006%20le%20dernier%20voyage/paroles-es.html" aria-label="El último viaje, paroles en espagnol">ES</a></p></li>
+<li data-t="25 ans après — partie 3 25 ans après — partie 3 25 years later — part 3 25 años después — parte 3"><a href="https://www.youtube.com/watch?v=nxt_7JgO7Pw" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/nxt_7JgO7Pw/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=nxt_7JgO7Pw">25 Ans Après — Partie 3</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../012%20part%203%2025%20ans%20apres/paroles-fr.html" aria-label="25 ans après — Partie 3, paroles en français">FR</a> · <a href="../012%20part%203%2025%20ans%20apres/paroles-en.html" aria-label="25 Years Later — Part 3, paroles en anglais">EN</a> · <a href="../012%20part%203%2025%20ans%20apres/paroles-es.html" aria-label="25 años después — Parte 3, paroles en espagnol">ES</a></p></li>
+<li data-t="berceuse noire berceuse noire dark lullaby canción de cuna oscura"><a href="https://www.youtube.com/watch?v=guAAqJD25u0" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/guAAqJD25u0/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=guAAqJD25u0">Berceuse noire</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../007%20berceuse%20noire/paroles-fr.html" aria-label="Berceuse noire, paroles en français">FR</a> · <a href="../007%20berceuse%20noire/paroles-en.html" aria-label="Dark Lullaby, paroles en anglais">EN</a> · <a href="../007%20berceuse%20noire/paroles-es.html" aria-label="Canción de cuna oscura, paroles en espagnol">ES</a></p></li>
+<li data-t="gangsta paradis scolaire gangsta paradis scolaire school gangsta paradise paraíso gangsta escolar"><a href="https://www.youtube.com/watch?v=ojOeJRlm6-4" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/ojOeJRlm6-4/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=ojOeJRlm6-4">Gangsta Paradis Scolaire</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../008%20gansta%20paradis%20scolaire/paroles-fr.html" aria-label="Gangsta paradis scolaire, paroles en français">FR</a> · <a href="../008%20gansta%20paradis%20scolaire/paroles-en.html" aria-label="School Gangsta Paradise, paroles en anglais">EN</a> · <a href="../008%20gansta%20paradis%20scolaire/paroles-es.html" aria-label="Paraíso gangsta escolar, paroles en espagnol">ES</a></p></li>
+<li data-t="les cicatrices du vide les cicatrices du vide the scars of the void las cicatrices del vacío"><a href="https://www.youtube.com/watch?v=tJMJUDRrrUE" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/tJMJUDRrrUE/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=tJMJUDRrrUE">Les cicatrices du vide</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../014%20les%20cicatrices%20du%20vide/paroles-fr.html" aria-label="Les cicatrices du vide, paroles en français">FR</a> · <a href="../014%20les%20cicatrices%20du%20vide/paroles-en.html" aria-label="The Scars of the Void, paroles en anglais">EN</a> · <a href="../014%20les%20cicatrices%20du%20vide/paroles-es.html" aria-label="Las cicatrices del vacío, paroles en espagnol">ES</a></p></li>
+<li data-t="j’ai vu sous un voile… plus de lumière sous le voile, la lumière i saw beneath a veil... no more light vi bajo un velo... ya no hay luz"><a href="https://www.youtube.com/watch?v=U2Tn7Ek4-kc" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/U2Tn7Ek4-kc/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=U2Tn7Ek4-kc">J’ai vu sous un voile… Plus de lumière</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-fr.html" aria-label="Sous le voile, la lumière, paroles en français">FR</a> · <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-en.html" aria-label="I Saw Beneath a Veil... No More Light, paroles en anglais">EN</a> · <a href="../017%20sous%20le%20voile%20la%20lumiere/paroles-es.html" aria-label="Vi bajo un velo... Ya no hay luz, paroles en espagnol">ES</a></p></li>
+<li data-t="vencido vaincu vanquished vencido"><a href="https://www.youtube.com/watch?v=A7MRdp0ezxQ" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/A7MRdp0ezxQ/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=A7MRdp0ezxQ">Vencido</a></h3>
+<p>Chanson en espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../016%20vencido/paroles-fr.html" aria-label="Vaincu, paroles en français">FR</a> · <a href="../016%20vencido/paroles-en.html" aria-label="Vanquished, paroles en anglais">EN</a> · <a href="../016%20vencido/paroles-es.html" aria-label="Vencido, paroles en espagnol">ES</a></p></li>
+<li data-t="les rêves portent le même visage les rêves portent le même visage dreams wear the same face los sueños llevan el mismo rostro"><a href="https://www.youtube.com/watch?v=gQ0OsbdyHMc" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/gQ0OsbdyHMc/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=gQ0OsbdyHMc">Les rêves portent le même visage</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-fr.html" aria-label="Les rêves portent le même visage, paroles en français">FR</a> · <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-en.html" aria-label="Dreams Wear the Same Face, paroles en anglais">EN</a> · <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-es.html" aria-label="Los sueños llevan el mismo rostro, paroles en espagnol">ES</a></p></li>
+<li data-t="11-m ghosts of atocha, version de 4:11 11m — le fantôme d&#x27;atocha 11m — ghost of atocha 11m — el fantasma de atocha"><a href="https://www.youtube.com/watch?v=SU7kYNPcpuc" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/SU7kYNPcpuc/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=SU7kYNPcpuc">11-M Ghosts of Atocha, version de 4:11</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-fr.html" aria-label="11M — Le fantôme d&#x27;Atocha, paroles en français">FR</a> · <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-en.html" aria-label="11M — Ghost of Atocha, paroles en anglais">EN</a> · <a href="../021%20-%2011M%20glost%20of%20Atocha/paroles-es.html" aria-label="11M — El fantasma de Atocha, paroles en espagnol">ES</a></p></li>
+<li data-t="bonnie &amp; clyde — les enfants du système bonnie and clyde — les enfants du système (version blues-rock) bonnie and clyde — children of the system (blues-rock version) bonnie y clyde — los hijos del sistema (versión blues-rock)"><a href="https://www.youtube.com/watch?v=WnIdeU0ZKFY" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/WnIdeU0ZKFY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=WnIdeU0ZKFY">Bonnie &amp; Clyde — Les Enfants du Système</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-fr.html" aria-label="Bonnie and Clyde — Les enfants du système (version blues-rock), paroles en français">FR</a> · <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-en.html" aria-label="Bonnie and Clyde — Children of the System (Blues-Rock Version), paroles en anglais">EN</a> · <a href="../020%20bonnie%20and%20Clyde%20-%20Les%20enfants%20du%20systeme%20(version%20blues-rock)/paroles-es.html" aria-label="Bonnie y Clyde — Los hijos del sistema (versión blues-rock), paroles en espagnol">ES</a></p></li>
+<li data-t="plombé — le système a la dent dure plombé — le système a la dent dure weighed down — the system dies hard agobiado — el sistema es duro de matar"><a href="https://www.youtube.com/watch?v=ya2vDuVdGm8" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/ya2vDuVdGm8/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=ya2vDuVdGm8">Plombé — Le système a la dent dure</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-fr.html" aria-label="Plombé — Le système a la dent dure, paroles en français">FR</a> · <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-en.html" aria-label="Weighed Down — The System Dies Hard, paroles en anglais">EN</a> · <a href="../019%20plomb%C3%A9%20-%20le%20systeme%20a%20la%20dent%20dure/paroles-es.html" aria-label="Agobiado — El sistema es duro de matar, paroles en espagnol">ES</a></p></li>
+<li data-t="ziin — comme bob marley ziin — comme bob marley ziin — like bob marley ziin — como bob marley"><a href="https://www.youtube.com/watch?v=3rt-btRZu1Y" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/3rt-btRZu1Y/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=3rt-btRZu1Y">Ziin — Comme Bob Marley</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../023%20ziin%20comme%20bob%20marley/paroles-fr.html" aria-label="Ziin — Comme Bob Marley, paroles en français">FR</a> · <a href="../023%20ziin%20comme%20bob%20marley/paroles-en.html" aria-label="Ziin — Like Bob Marley, paroles en anglais">EN</a> · <a href="../023%20ziin%20comme%20bob%20marley/paroles-es.html" aria-label="Ziin — Como Bob Marley, paroles en espagnol">ES</a></p></li>
+<li data-t="où es-tu, toi, toi, mon toit ? où es-tu, toi, toi, mon toit ? where are you, you, you, my roof? ¿dónde estás, tú, tú, mi techo?"><a href="https://www.youtube.com/watch?v=BFxa0YuYXfk" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/BFxa0YuYXfk/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=BFxa0YuYXfk">Où es-tu, toi, toi, mon toit ?</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-fr.html" aria-label="Où es-tu, toi, toi, mon toit ?, paroles en français">FR</a> · <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-en.html" aria-label="Where Are You, You, You, My Roof?, paroles en anglais">EN</a> · <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-es.html" aria-label="¿Dónde estás, tú, tú, mi techo?, paroles en espagnol">ES</a></p></li>
+<li data-t="le murmur des silencieux (reinvented) le mur(mur) des silencieux the mur(mur) of the silenced el mur(mullo) de los que callan"><a href="https://www.youtube.com/watch?v=tkKueP1P8Xw" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/tkKueP1P8Xw/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=tkKueP1P8Xw">Le murMur des Silencieux (reinvented)</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-fr.html" aria-label="Le mur(mur) des silencieux, paroles en français">FR</a> · <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-en.html" aria-label="The Mur(mur) of the Silenced, paroles en anglais">EN</a> · <a href="../024%20le%20mur%20mur%20des%20silencieux/paroles-es.html" aria-label="El mur(mullo) de los que callan, paroles en espagnol">ES</a></p></li>
+<li data-t="six petits points (louis braille) six points de lumière six points of light seis puntos de luz"><a href="https://www.youtube.com/watch?v=cDCAt_-NO70" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/cDCAt_-NO70/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=cDCAt_-NO70">Six petits points (Louis Braille)</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../027%20six%20points%20de%20lumiere/paroles-fr.html" aria-label="Six points de lumière, paroles en français">FR</a> · <a href="../027%20six%20points%20de%20lumiere/paroles-en.html" aria-label="Six Points of Light, paroles en anglais">EN</a> · <a href="../027%20six%20points%20de%20lumiere/paroles-es.html" aria-label="Seis puntos de luz, paroles en espagnol">ES</a></p></li>
+<li data-t="les chaussures du silence les chaussures du silence the shoes of silence los zapatos del silencio"><a href="https://www.youtube.com/watch?v=fxrO1qDFr4s" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/fxrO1qDFr4s/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=fxrO1qDFr4s">Les chaussures du silence</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../026%20les%20chaussures%20du%20silence/paroles-fr.html" aria-label="Les chaussures du silence, paroles en français">FR</a> · <a href="../026%20les%20chaussures%20du%20silence/paroles-en.html" aria-label="The Shoes of Silence, paroles en anglais">EN</a> · <a href="../026%20les%20chaussures%20du%20silence/paroles-es.html" aria-label="Los zapatos del silencio, paroles en espagnol">ES</a></p></li>
+<li data-t="faites-en un monde bon (live) faites-en un monde bon — partie 1 make it a better world — part 1 hagamos un mundo mejor — parte 1"><a href="https://www.youtube.com/watch?v=Db7Xjf7qQDk" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Db7Xjf7qQDk/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=Db7Xjf7qQDk">Faites-en un monde bon (live)</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-fr.html" aria-label="Faites-en un monde bon — Partie 1, paroles en français">FR</a> · <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-en.html" aria-label="Make It a Better World — Part 1, paroles en anglais">EN</a> · <a href="../028%20faites-en%20un%20monde%20bon%20partie%201/paroles-es.html" aria-label="Hagamos un mundo mejor — Parte 1, paroles en espagnol">ES</a></p></li>
+<li data-t="l&#x27;héritage du vice tu vois papa (l&#x27;héritage du vice) you see, dad (the legacy of vice) ¿ves, papá? (la herencia del vicio)"><a href="https://www.youtube.com/watch?v=zEiRRqhu-a0" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/zEiRRqhu-a0/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=zEiRRqhu-a0">L&#x27;héritage du Vice</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../003%20tu%20vois%20papa/paroles-fr.html" aria-label="Tu vois papa (L&#x27;héritage du vice), paroles en français">FR</a> · <a href="../003%20tu%20vois%20papa/paroles-en.html" aria-label="You See, Dad (The Legacy of Vice), paroles en anglais">EN</a> · <a href="../003%20tu%20vois%20papa/paroles-es.html" aria-label="¿Ves, papá? (La herencia del vicio), paroles en espagnol">ES</a></p></li>
+<li data-t="mélodie psychose "><a href="https://www.youtube.com/watch?v=DgHUM30X4J0" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/DgHUM30X4J0/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=DgHUM30X4J0">Mélodie Psychose</a></h3>
+<p>Chanson en français<br>Paroles à venir</p></li>
+<li data-t="double douleur "><a href="https://www.youtube.com/watch?v=78dDFoqyPCM" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/78dDFoqyPCM/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=78dDFoqyPCM">Double douleur</a></h3>
+<p>Chanson en français<br>Paroles à venir</p></li>
+<li data-t="vous les femmes qui… "><a href="https://www.youtube.com/watch?v=uwDNUVL_Uyk" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/uwDNUVL_Uyk/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=uwDNUVL_Uyk">Vous les femmes qui…</a></h3>
+<p>Chanson en français<br>Paroles à venir</p></li>
+</ul>
+</section>
+<section id="sans">
+<h2>Sans sous-titres ou à préciser</h2>
+<p class="intro">27 vidéos. Les paroles se lisent sur la page de la chanson.</p>
+<ul class="vids">
+<li data-t="9/11 survivors — remember us, version 1 9/11 survivors — remember us 9/11 survivors — remember us 9/11 survivors — remember us"><a href="https://www.youtube.com/watch?v=1UXLO3hQjr8" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/1UXLO3hQjr8/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=1UXLO3hQjr8">9/11 Survivors — Remember Us, version 1</a></h3>
+<p><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-fr.html" aria-label="9/11 Survivors — Remember Us, paroles en français">FR</a> · <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-en.html" aria-label="9/11 Survivors — Remember Us, paroles en anglais">EN</a> · <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-es.html" aria-label="9/11 Survivors — Remember Us, paroles en espagnol">ES</a></p></li>
+<li data-t="9/11 survivors — remember us, version 2 9/11 survivors — remember us 9/11 survivors — remember us 9/11 survivors — remember us"><a href="https://www.youtube.com/watch?v=1Bm7HCvg8WA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/1Bm7HCvg8WA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=1Bm7HCvg8WA">9/11 Survivors — Remember Us, version 2</a></h3>
+<p><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-fr.html" aria-label="9/11 Survivors — Remember Us, paroles en français">FR</a> · <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-en.html" aria-label="9/11 Survivors — Remember Us, paroles en anglais">EN</a> · <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-es.html" aria-label="9/11 Survivors — Remember Us, paroles en espagnol">ES</a></p></li>
+<li data-t="9/11 survivors — remember us, version fr 9/11 survivors — remember us 9/11 survivors — remember us 9/11 survivors — remember us"><a href="https://www.youtube.com/watch?v=pdh-Osoj3rE" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/pdh-Osoj3rE/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=pdh-Osoj3rE">9/11 Survivors — Remember Us, version FR</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-fr.html" aria-label="9/11 Survivors — Remember Us, paroles en français">FR</a> · <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-en.html" aria-label="9/11 Survivors — Remember Us, paroles en anglais">EN</a> · <a href="../000%209-11%20survivor%20-%20remember%20us/paroles-es.html" aria-label="9/11 Survivors — Remember Us, paroles en espagnol">ES</a></p></li>
+<li data-t="love… not war l&#x27;amour... pas la guerre love... not war amor... no guerra"><a href="https://www.youtube.com/watch?v=z6iyXTB48AQ" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/z6iyXTB48AQ/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=z6iyXTB48AQ">Love… Not War</a></h3>
+<p>Chanson en anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-fr.html" aria-label="L&#x27;amour... pas la guerre, paroles en français">FR</a> · <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-en.html" aria-label="Love... Not War, paroles en anglais">EN</a> · <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-es.html" aria-label="Amor... no guerra, paroles en espagnol">ES</a></p></li>
+<li data-t="canción de cuna oscura berceuse noire dark lullaby canción de cuna oscura"><a href="https://www.youtube.com/watch?v=_W-MHSHlG5Q" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/_W-MHSHlG5Q/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=_W-MHSHlG5Q">Canción de cuna oscura</a></h3>
+<p>Chanson en espagnol<br>Paroles : <a href="../007%20berceuse%20noire/paroles-fr.html" aria-label="Berceuse noire, paroles en français">FR</a> · <a href="../007%20berceuse%20noire/paroles-en.html" aria-label="Dark Lullaby, paroles en anglais">EN</a> · <a href="../007%20berceuse%20noire/paroles-es.html" aria-label="Canción de cuna oscura, paroles en espagnol">ES</a></p></li>
+<li data-t="le serment du labyrinthe — partie 1 le serment du labyrinthe — partie 1 the labyrinth&#x27;s oath — part 1 el juramento del laberinto — parte 1"><a href="https://www.youtube.com/watch?v=omiZuulkqI0" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/omiZuulkqI0/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=omiZuulkqI0">Le Serment du Labyrinthe — Partie 1</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-fr.html" aria-label="Le serment du labyrinthe — Partie 1, paroles en français">FR</a> · <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-en.html" aria-label="The Labyrinth&#x27;s Oath — Part 1, paroles en anglais">EN</a> · <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-es.html" aria-label="El juramento del laberinto — Parte 1, paroles en espagnol">ES</a></p></li>
+<li data-t="gangsta school paradise gangsta paradis scolaire school gangsta paradise paraíso gangsta escolar"><a href="https://www.youtube.com/watch?v=BTsQ_oy5LIw" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/BTsQ_oy5LIw/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=BTsQ_oy5LIw">Gangsta School Paradise</a></h3>
+<p>Chanson en anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../008%20gansta%20paradis%20scolaire/paroles-fr.html" aria-label="Gangsta paradis scolaire, paroles en français">FR</a> · <a href="../008%20gansta%20paradis%20scolaire/paroles-en.html" aria-label="School Gangsta Paradise, paroles en anglais">EN</a> · <a href="../008%20gansta%20paradis%20scolaire/paroles-es.html" aria-label="Paraíso gangsta escolar, paroles en espagnol">ES</a></p></li>
+<li data-t="la main tendue — partie 2 la main tendue — partie 2 the helping hand — part 2 la mano tendida — parte 2"><a href="https://www.youtube.com/watch?v=ZQHp6wFmSzY" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/ZQHp6wFmSzY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=ZQHp6wFmSzY">La Main Tendue — Partie 2</a></h3>
+<p>Chanson en français<br>Paroles : <a href="../011%20part%202%20la%20main%20tendue/paroles-fr.html" aria-label="La main tendue — Partie 2, paroles en français">FR</a> · <a href="../011%20part%202%20la%20main%20tendue/paroles-en.html" aria-label="The Helping Hand — Part 2, paroles en anglais">EN</a> · <a href="../011%20part%202%20la%20main%20tendue/paroles-es.html" aria-label="La mano tendida — Parte 2, paroles en espagnol">ES</a></p></li>
+<li data-t="el juramento del laberinto — parte 1 le serment du labyrinthe — partie 1 the labyrinth&#x27;s oath — part 1 el juramento del laberinto — parte 1"><a href="https://www.youtube.com/watch?v=28UDpgzHAcs" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/28UDpgzHAcs/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=28UDpgzHAcs">El Juramento del Laberinto — Parte 1</a></h3>
+<p>Chanson en espagnol<br>Paroles : <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-fr.html" aria-label="Le serment du labyrinthe — Partie 1, paroles en français">FR</a> · <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-en.html" aria-label="The Labyrinth&#x27;s Oath — Part 1, paroles en anglais">EN</a> · <a href="../010%20part%201%20le%20serment%20du%20labyrinthe/paroles-es.html" aria-label="El juramento del laberinto — Parte 1, paroles en espagnol">ES</a></p></li>
+<li data-t="l’amour… pas la guerre l&#x27;amour... pas la guerre love... not war amor... no guerra"><a href="https://www.youtube.com/watch?v=fMSO_iR41R8" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/fMSO_iR41R8/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=fMSO_iR41R8">L’amour… pas la guerre</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-fr.html" aria-label="L&#x27;amour... pas la guerre, paroles en français">FR</a> · <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-en.html" aria-label="Love... Not War, paroles en anglais">EN</a> · <a href="../005%20l%20amour%20pas%20la%20guerre/paroles-es.html" aria-label="Amor... no guerra, paroles en espagnol">ES</a></p></li>
+<li data-t="fronteras de ceniza frontières de cendre borders of ash fronteras de ceniza"><a href="https://www.youtube.com/watch?v=NFeUFLm4E3A" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/NFeUFLm4E3A/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=NFeUFLm4E3A">Fronteras de ceniza</a></h3>
+<p>Chanson en espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../015%20Frontieres%20de%20cendre/paroles-fr.html" aria-label="Frontières de cendre, paroles en français">FR</a> · <a href="../015%20Frontieres%20de%20cendre/paroles-en.html" aria-label="Borders of Ash, paroles en anglais">EN</a> · <a href="../015%20Frontieres%20de%20cendre/paroles-es.html" aria-label="Fronteras de ceniza, paroles en espagnol">ES</a></p></li>
+<li data-t="sous les cendres sous les cendres under the ashes bajo las cenizas"><a href="https://www.youtube.com/watch?v=xVR45Xsmjck" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/xVR45Xsmjck/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=xVR45Xsmjck">Sous les cendres</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../013%20sous%20les%20cendres/paroles-fr.html" aria-label="Sous les cendres, paroles en français">FR</a> · <a href="../013%20sous%20les%20cendres/paroles-en.html" aria-label="Under the Ashes, paroles en anglais">EN</a> · <a href="../013%20sous%20les%20cendres/paroles-es.html" aria-label="Bajo las cenizas, paroles en espagnol">ES</a></p></li>
+<li data-t="scars of the emptiness les cicatrices du vide the scars of the void las cicatrices del vacío"><a href="https://www.youtube.com/watch?v=68rFYKdUdRI" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/68rFYKdUdRI/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=68rFYKdUdRI">Scars of the Emptiness</a></h3>
+<p>Chanson en anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../014%20les%20cicatrices%20du%20vide/paroles-fr.html" aria-label="Les cicatrices du vide, paroles en français">FR</a> · <a href="../014%20les%20cicatrices%20du%20vide/paroles-en.html" aria-label="The Scars of the Void, paroles en anglais">EN</a> · <a href="../014%20les%20cicatrices%20du%20vide/paroles-es.html" aria-label="Las cicatrices del vacío, paroles en espagnol">ES</a></p></li>
+<li data-t="frontières de cendre frontières de cendre borders of ash fronteras de ceniza"><a href="https://www.youtube.com/watch?v=7uSBUFzGO9A" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/7uSBUFzGO9A/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=7uSBUFzGO9A">Frontières de cendre</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../015%20Frontieres%20de%20cendre/paroles-fr.html" aria-label="Frontières de cendre, paroles en français">FR</a> · <a href="../015%20Frontieres%20de%20cendre/paroles-en.html" aria-label="Borders of Ash, paroles en anglais">EN</a> · <a href="../015%20Frontieres%20de%20cendre/paroles-es.html" aria-label="Fronteras de ceniza, paroles en espagnol">ES</a></p></li>
+<li data-t="los sueños llevan el mismo rostro les rêves portent le même visage dreams wear the same face los sueños llevan el mismo rostro"><a href="https://www.youtube.com/watch?v=rgOx2sdY_vQ" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/rgOx2sdY_vQ/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=rgOx2sdY_vQ">Los sueños llevan el mismo rostro</a></h3>
+<p>Chanson en espagnol<br>Paroles : <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-fr.html" aria-label="Les rêves portent le même visage, paroles en français">FR</a> · <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-en.html" aria-label="Dreams Wear the Same Face, paroles en anglais">EN</a> · <a href="../018%20les%20reves%20portent%20le%20meme%20visage/paroles-es.html" aria-label="Los sueños llevan el mismo rostro, paroles en espagnol">ES</a></p></li>
+<li data-t="vaincu vaincu vanquished vencido"><a href="https://www.youtube.com/watch?v=76MjsHVs4tw" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/76MjsHVs4tw/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=76MjsHVs4tw">Vaincu</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../016%20vencido/paroles-fr.html" aria-label="Vaincu, paroles en français">FR</a> · <a href="../016%20vencido/paroles-en.html" aria-label="Vanquished, paroles en anglais">EN</a> · <a href="../016%20vencido/paroles-es.html" aria-label="Vencido, paroles en espagnol">ES</a></p></li>
+<li data-t="vanquished vaincu vanquished vencido"><a href="https://www.youtube.com/watch?v=TE69C7BOxyI" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/TE69C7BOxyI/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=TE69C7BOxyI">Vanquished</a></h3>
+<p>Chanson en anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../016%20vencido/paroles-fr.html" aria-label="Vaincu, paroles en français">FR</a> · <a href="../016%20vencido/paroles-en.html" aria-label="Vanquished, paroles en anglais">EN</a> · <a href="../016%20vencido/paroles-es.html" aria-label="Vencido, paroles en espagnol">ES</a></p></li>
+<li data-t="¿dónde estás, tú, tú, mi techo? où es-tu, toi, toi, mon toit ? where are you, you, you, my roof? ¿dónde estás, tú, tú, mi techo?"><a href="https://www.youtube.com/watch?v=AqtmjLD9rfM" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/AqtmjLD9rfM/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=AqtmjLD9rfM">¿Dónde estás, tú, tú, mi techo?</a></h3>
+<p>Chanson en espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-fr.html" aria-label="Où es-tu, toi, toi, mon toit ?, paroles en français">FR</a> · <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-en.html" aria-label="Where Are You, You, You, My Roof?, paroles en anglais">EN</a> · <a href="../022-%20Ou%20es-tu%20toi,%20toi,%20mon%20toit/paroles-es.html" aria-label="¿Dónde estás, tú, tú, mi techo?, paroles en espagnol">ES</a></p></li>
+<li data-t="ziin — como bob marley ziin — comme bob marley ziin — like bob marley ziin — como bob marley"><a href="https://www.youtube.com/watch?v=6_I1zvbMy0s" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/6_I1zvbMy0s/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=6_I1zvbMy0s">Ziin — Como Bob Marley</a></h3>
+<p>Chanson en espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../023%20ziin%20comme%20bob%20marley/paroles-fr.html" aria-label="Ziin — Comme Bob Marley, paroles en français">FR</a> · <a href="../023%20ziin%20comme%20bob%20marley/paroles-en.html" aria-label="Ziin — Like Bob Marley, paroles en anglais">EN</a> · <a href="../023%20ziin%20comme%20bob%20marley/paroles-es.html" aria-label="Ziin — Como Bob Marley, paroles en espagnol">ES</a></p></li>
+<li data-t="the shoes of silence les chaussures du silence the shoes of silence los zapatos del silencio"><a href="https://www.youtube.com/watch?v=n0aFtOFuMVA" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/n0aFtOFuMVA/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=n0aFtOFuMVA">The Shoes of Silence</a></h3>
+<p>Chanson en anglais<br>Paroles : <a href="../026%20les%20chaussures%20du%20silence/paroles-fr.html" aria-label="Les chaussures du silence, paroles en français">FR</a> · <a href="../026%20les%20chaussures%20du%20silence/paroles-en.html" aria-label="The Shoes of Silence, paroles en anglais">EN</a> · <a href="../026%20les%20chaussures%20du%20silence/paroles-es.html" aria-label="Los zapatos del silencio, paroles en espagnol">ES</a></p></li>
+<li data-t="vendico vaincu vanquished vencido"><a href="https://www.youtube.com/watch?v=G9lPx10Lgxs" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/G9lPx10Lgxs/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=G9lPx10Lgxs">Vendico</a></h3>
+<p>Chanson en espagnol<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../016%20vencido/paroles-fr.html" aria-label="Vaincu, paroles en français">FR</a> · <a href="../016%20vencido/paroles-en.html" aria-label="Vanquished, paroles en anglais">EN</a> · <a href="../016%20vencido/paroles-es.html" aria-label="Vencido, paroles en espagnol">ES</a></p></li>
+<li data-t="soleil y tu "><a href="https://www.youtube.com/watch?v=44L-1uy1cN8" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/44L-1uy1cN8/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=44L-1uy1cN8">Soleil y tu</a></h3>
+<p>Paroles à venir</p></li>
+<li data-t="je t&#x27;aime mal... mais je te l&#x27;écris "><a href="https://www.youtube.com/watch?v=DZPYe2ym7Fg" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/DZPYe2ym7Fg/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=DZPYe2ym7Fg">Je t&#x27;aime mal... mais je te l&#x27;écris</a></h3>
+<p>Chanson en français<br>Paroles à venir</p></li>
+<li data-t="loin de votre logique "><a href="https://www.youtube.com/watch?v=ogLAfXJHRNs" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/ogLAfXJHRNs/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=ogLAfXJHRNs">Loin de votre logique</a></h3>
+<p>Chanson en français<br>Paroles à venir</p></li>
+<li data-t="le père noël est anonyme le père noël est anonyme santa claus is anonymous papá noel es anónimo"><a href="https://www.youtube.com/watch?v=twNUblfiJLM" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/twNUblfiJLM/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=twNUblfiJLM">Le Père Noël est anonyme</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-fr.html" aria-label="Le Père Noël est anonyme, paroles en français">FR</a> · <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-en.html" aria-label="Santa Claus Is Anonymous, paroles en anglais">EN</a> · <a href="../033%20Le%20Pere%20Noel%20est%20anonyme/paroles-es.html" aria-label="Papá Noel es anónimo, paroles en espagnol">ES</a></p></li>
+<li data-t="la fan d’amy winehouse la fan d&#x27;amy winehouse amy winehouse&#x27;s fan la fan de amy winehouse"><a href="https://www.youtube.com/watch?v=1L5K0R5IQZo" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/1L5K0R5IQZo/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=1L5K0R5IQZo">La fan d’Amy Winehouse</a></h3>
+<p>Chanson en français<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-fr.html" aria-label="La fan d&#x27;Amy Winehouse, paroles en français">FR</a> · <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-en.html" aria-label="Amy Winehouse&#x27;s Fan, paroles en anglais">EN</a> · <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-es.html" aria-label="La fan de Amy Winehouse, paroles en espagnol">ES</a></p></li>
+<li data-t="the amy winehouse fan la fan d&#x27;amy winehouse amy winehouse&#x27;s fan la fan de amy winehouse"><a href="https://www.youtube.com/watch?v=JCi5pZSGSgg" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/JCi5pZSGSgg/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=JCi5pZSGSgg">The Amy Winehouse Fan</a></h3>
+<p>Chanson en anglais<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-fr.html" aria-label="La fan d&#x27;Amy Winehouse, paroles en français">FR</a> · <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-en.html" aria-label="Amy Winehouse&#x27;s Fan, paroles en anglais">EN</a> · <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-es.html" aria-label="La fan de Amy Winehouse, paroles en espagnol">ES</a></p></li>
+</ul>
+</section>
+<section id="sorties">
+<h2>Nouvelles sorties</h2>
+<p class="intro">2 vidéos. Vidéos programmées sur YouTube.</p>
+<ul class="vids">
+<li data-t="whose fault is it? à qui la faute ? whose fault is it? ¿de quién es la culpa?"><a href="https://www.youtube.com/watch?v=-gDQZGRF9Go" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/-gDQZGRF9Go/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=-gDQZGRF9Go">Whose Fault Is It?</a></h3>
+<p>Chanson en anglais<br>Première le 1er janvier 2027<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../030%20A%20qui%20la%20faute/paroles-fr.html" aria-label="À qui la faute ?, paroles en français">FR</a> · <a href="../030%20A%20qui%20la%20faute/paroles-en.html" aria-label="Whose Fault Is It?, paroles en anglais">EN</a> · <a href="../030%20A%20qui%20la%20faute/paroles-es.html" aria-label="¿De quién es la culpa?, paroles en espagnol">ES</a></p></li>
+<li data-t="la fan de amy winehouse la fan d&#x27;amy winehouse amy winehouse&#x27;s fan la fan de amy winehouse"><a href="https://www.youtube.com/watch?v=xVzAX6Gaj-U" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/xVzAX6Gaj-U/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=xVzAX6Gaj-U">La fan de Amy Winehouse</a></h3>
+<p>Chanson en espagnol<br>Première le 30 décembre 2026<br><span class="sens">⚠️ Thème sensible</span><br>Paroles : <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-fr.html" aria-label="La fan d&#x27;Amy Winehouse, paroles en français">FR</a> · <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-en.html" aria-label="Amy Winehouse&#x27;s Fan, paroles en anglais">EN</a> · <a href="../031%20La%20fan%20d%20Amy%20Winehouse/paroles-es.html" aria-label="La fan de Amy Winehouse, paroles en espagnol">ES</a></p></li>
+</ul>
+</section>
+<section id="autour">
+<h2>Autour des chansons</h2>
+<p class="intro">2 vidéos. Annonces et présentation du projet.</p>
+<ul class="vids">
+<li data-t="peace, love, paz, amor — calendrier "><a href="https://www.youtube.com/watch?v=BWxr66qIg9U" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/BWxr66qIg9U/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=BWxr66qIg9U">Peace, Love, Paz, Amor — calendrier</a></h3>
+<p></p></li>
+<li data-t="apprendre les langues et la musique autrement "><a href="https://www.youtube.com/watch?v=m4K29wpRU4s" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/m4K29wpRU4s/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""></a>
+<h3><a href="https://www.youtube.com/watch?v=m4K29wpRU4s">Apprendre les langues et la musique autrement</a></h3>
+<p></p></li>
+</ul>
+</section>
+<section id="textes">
+<h2>Aussi au répertoire</h2>
+<p class="intro">Un texte qui ne figure pas dans la playlist des archives.</p>
+<ul class="vids"><li data-t="les fantômes de la tolérance ghosts of tolerance fantasmas de tolerancia"><h3><a href="../009%20les%20fantomes%20de%20la%20tol%C3%A9rances/">Les Fantômes de la Tolérance</a></h3><p>Paroles : <a href="../009%20les%20fantomes%20de%20la%20tol%C3%A9rances/paroles-fr.html" aria-label="Les Fantômes de la Tolérance, paroles en français">FR</a> · <a href="../009%20les%20fantomes%20de%20la%20tol%C3%A9rances/paroles-en.html" aria-label="Ghosts of Tolerance, paroles en anglais">EN</a> · <a href="../009%20les%20fantomes%20de%20la%20tol%C3%A9rances/paroles-es.html" aria-label="Fantasmas de Tolerancia, paroles en espagnol">ES</a></p></li></ul>
+</section>
+<p id="none" hidden>Aucune chanson ne correspond à cette recherche.</p>
+</main>
+<footer style="padding:0;border:0">
+<div style="background:#121212;color:#e6dfcf;border-top:2px solid #b8962e;padding:36px 20px 24px;font-family:Georgia,serif;font-size:17px;line-height:1.4;letter-spacing:0;text-align:left">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:28px 48px;max-width:1100px;margin:0 auto">
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎵 L’univers musical</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.com</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/">🇫🇷 Accueil en français</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-en/">🇬🇧 Home in English</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-es/">🇪🇸 Inicio en español</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎓 Transmission</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.org</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/">🗣️ Langues et tablatures, vol. 1 · 2026</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/2027-janvier-juin/">🎸 Langues et tablatures, vol. 2 · 2027</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/textes-1-archives-trefle-minotaure/">📜 Textes des chansons, archives</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">❤️ Damon &amp; Betty Blue ♠️</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">Nous suivre · Follow us · Síguenos</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.youtube.com/@bettybluedamon">▶️ YouTube @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.tiktok.com/@bettybluedamon">🎬 TikTok @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.facebook.com/trefleminotaure">📘 Facebook</a>
+</div>
+</div>
+<p style="text-align:center;margin:30px 0 0;padding-top:18px;border-top:1px solid #3a2a10;color:#b8a880;font-size:15px">Une chanson. Trois langues. Une infinité de passerelles.<br>© 2026–2027 WoT – World of Transmission · Damon &amp; Betty Blue · Tous droits réservés</p>
+</div>
+</footer>
+<script>
+var n=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’]/g,"'")};
+document.getElementById('q').addEventListener('input',function(){
+  var v=n(this.value.trim()),any=false;
+  document.querySelectorAll('.a-main section').forEach(function(s){var k=0;s.querySelectorAll('li').forEach(function(l){var ok=n(l.dataset.t).indexOf(v)>-1;l.hidden=!ok;if(ok)k++});s.hidden=!k;if(k)any=true});
+  document.getElementById('none').hidden=any;
+});
+</script>
+</body>
+</html>
