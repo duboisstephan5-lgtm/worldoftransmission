@@ -235,27 +235,86 @@
     .card-num { font-size: 0.8rem; }
     .hero-title { font-size: 5.2vw; white-space: nowrap; }
   }
+
+  /* En-tête bannière TRANSMISSION */
+  .seasons { padding-top: 16px; }
+  .hero { padding: 0 0 32px; background: #0e0a04; }
+  .hero::before { display: none; }
+  .banner { position: relative; max-width: 1280px; margin: 0 auto; }
+  .banner img { display: block; width: 100%; height: auto; }
+  .banner::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, transparent 80%, #0e0a04 100%), linear-gradient(90deg, #0e0a04 0%, transparent 7%, transparent 93%, #0e0a04 100%); }
+  .hero-head { position: relative; padding: 0 16px; }
+  .hero-over { font-family: "Cinzel", serif; color: #cfc6b0; font-size: clamp(.8rem, 2.4vw, 1.1rem); letter-spacing: .08em; display: block; }
+  .hero-title { font-family: "Cinzel", serif; font-weight: 600; white-space: normal; }
+  .hero-big { display: block; font-size: clamp(2rem, 8.6vw, 5rem); letter-spacing: .06em; line-height: 1.15; }
+  .hero-learn { font-family: "Cinzel", serif; color: var(--parchment); font-size: clamp(.85rem, 2.3vw, 1.15rem); line-height: 1.7; margin-top: 8px; }
+  .hero-learn span { display: inline-block; margin: 0 12px; }
+  .hero-com { margin-top: 18px; font-size: 1.05rem; }
+  .hero-com a { color: var(--gold-light); }
+
+  /* Menu commun avec worldoftransmission.com */
+  .site-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 36px; padding: 16px 20px; background: #121212; border-bottom: 1px solid #3a2a10; }
+  .site-name { font-family: "Cinzel", serif; font-weight: 700; font-size: 1.15rem; color: var(--gold-light); text-decoration: none; }
+  .site-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 20px; }
+  .site-menu a { color: #e6dfcf; text-decoration: none; font-size: 1.08rem; padding: 7px 0; border-bottom: 2px solid transparent; }
+  .site-menu a:hover { color: var(--gold-light); }
+  .site-menu a[aria-current] { color: var(--gold-light); border-color: var(--gold); }
+  @media (max-width: 600px) { .site-top { padding: 12px 10px; } .site-menu { display: grid; grid-template-columns: auto auto; gap: 0 26px; justify-content: center; } }
+
+  /* Rubriques */
+  .rubriques { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 56px; padding: 22px 12px 20px; }
+  .rubrique { text-align: center; }
+  .rub-title { font-family: "Cinzel", serif; color: #e8d5a0; font-size: 1rem; margin-bottom: 10px; }
+  .rubriques .seasons { padding: 0; }
+  .season.soon { opacity: .75; border-style: dashed; }
 </style>
+<link rel="canonical" href="https://worldoftransmission.org/2027-janvier-juin/">
 </head>
 <body>
+<header class="site-top">
+  <a class="site-name" href="https://worldoftransmission.com/">❤️ WoT – World of Transmission ♠️</a>
+  <nav class="site-menu" aria-label="Menu principal">
+    <a href="https://worldoftransmission.com/">🌀 Accueil</a>
+    <a href="https://worldoftransmission.com/accueil/ia-ma-complice/">🤍 IA, ma complice</a>
+    <a href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+    <a href="../" aria-current="true">🍀 Transmission</a>
+    <a href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+    <a href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+    <a href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+    <a href="https://www.facebook.com/trefleminotaure">✉️ Contact</a>
+  </nav>
+</header>
+
 
 <div class="hero">
-  <h1 class="hero-title"><span class="hero-sym">❤️</span> WoT <span class="hero-dot">–</span> World <span class="hero-dot">of</span> Transmission <span class="hero-sym">♠️</span></h1>
+  <div class="banner"><img src="../banniere-transmission.jpg" width="1785" height="756" alt="Betty Blue enseigne les langues et Damon la guitare, devant un tableau noir où figurent FR, EN, ES et une tablature, avec une classe d'élèves de tous âges et de tous horizons"></div>
+  <div class="hero-head">
+  <h1 class="hero-title"><span class="hero-over">❤️ WoT – World of Transmission .org ♠️</span> <span class="hero-big">TRANSMISSION</span></h1>
+  <p class="hero-learn"><span>Langues · Languages · Idiomas</span> <span>Tablatures · Tabs · Tablaturas</span></p>
+  </div>
   <p class="hero-desc">Damon &amp; Betty Blue – Poetic Alternative Rock</p>
   <div class="motto">
     <p class="fr">Les langues, comme la musique, ne devraient jamais être freinées par les frontières.</p>
     <p class="en">Languages, like music, should never be held back by borders.</p>
     <p class="es">Las lenguas, al igual que la música, nunca deberían verse limitadas por las fronteras.</p>
-    <hr>
-    <p class="tr-title">🪶 🎓 TRANSMISSION</p>
     <p class="tagline">Une chanson. Trois langues. Une infinité de passerelles.<br><span>One song. Three languages. Endless bridges. · Una canción. Tres idiomas. Infinitos puentes.</span></p>
   </div>
-  <p class="hero-sub">Paroles / Lyrics / Letras · Pédagogique / Guide / Guía · Tablatures / Tabs / Tablaturas</p>
 </div>
 
-<nav class="seasons">
-  <a class="season" href="../">📀 Vol. 1 · 2026<small>juin–déc. · Jun–Dec · jun–dic</small></a>
-  <a class="season active" href="./">📀 Vol. 2 · 2027<small>janv.–juin · Jan–Jun · ene–jun</small></a>
+<nav class="rubriques" aria-label="Rubriques">
+  <div class="rubrique"><p class="rub-title">🎓 Pédagogique · Learn · Aprender</p>
+    <div class="seasons">
+      <a class="season" href="../">N° 1 · 2026<small>juin–déc. · Jun–Dec · jun–dic</small></a>
+      <a class="season active" href="./" aria-current="page">N° 2 · 2027<small>janv.–juin · Jan–Jun · ene–jun</small></a>
+    </div>
+  </div>
+  <div class="rubrique"><p class="rub-title">📜 Textes · Lyrics · Letras</p>
+    <div class="seasons">
+      <a class="season" href="../textes-1-archives-trefle-minotaure/">N° 1 · Archives<small>Univers de Trèfle Minotaure</small></a>
+      <span class="season soon">N° 2 · 2027<small>dès janvier · from January · desde enero</small></span>
+    </div>
+  </div>
 </nav>
 
 <div class="filters">
@@ -266,15 +325,49 @@
 
 <div class="catalogue">
   <div class="cat-header">
-    <span id="count">—</span> chanson(s) — catalogue mis à jour automatiquement
+    <span id="count">5</span> chanson(s) — catalogue mis à jour automatiquement
   </div>
-  <div id="cards"></div>
+  <div id="cards">
+    <!-- Liste fixe lue par les moteurs de recherche ; remplacée à l'écran par catalogue.json -->
+    <div class="card"><div class="card-inner"><div class="card-num">034</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="034%20Le%20yin%20et%20le%20yang/">Le yin et le yang, l’ombre et la lumière / Yin and Yang, the Shadow and the Light / El yin y el yang, la sombra y la luz</a></div><div class="tab-line"><a href="034%20Le%20yin%20et%20le%20yang/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="034%20Le%20yin%20et%20le%20yang/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="034%20Le%20yin%20et%20le%20yang/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">035</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="035%20Le%20monde%20que%20nous%20leur%20laisserons/">Le monde que nous leur laisserons / The World We’ll Leave Behind / El mundo que les dejaremos</a></div><div class="tab-line"><a href="035%20Le%20monde%20que%20nous%20leur%20laisserons/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="035%20Le%20monde%20que%20nous%20leur%20laisserons/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="035%20Le%20monde%20que%20nous%20leur%20laisserons/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">036</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="036%20Quand%20la%20memoire%20s&#x27;en%20mele/">Quand la mémoire s&#x27;en mêle / When Memory Meddles / Cuando la memoria se enreda</a></div><div class="tab-line"><a href="036%20Quand%20la%20memoire%20s&#x27;en%20mele/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="036%20Quand%20la%20memoire%20s&#x27;en%20mele/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="036%20Quand%20la%20memoire%20s&#x27;en%20mele/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">037</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="037%20Qui%20etait%20la_Bete/">Qui était la Bête ? / But Who Is the Beast? / ¿Pero quién es la Bestia?</a></div><div class="tab-line"><a href="037%20Qui%20etait%20la_Bete/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="037%20Qui%20etait%20la_Bete/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="037%20Qui%20etait%20la_Bete/paroles-es.html">Letra</a></div></div></div></div>
+    <div class="card"><div class="card-inner"><div class="card-num">038</div><div class="card-body"><div class="card-titles"><a class="card-main-title" style="text-decoration:none" href="038%20succubus%20blues/">Succubus Blues / The Succubus Blues / El Succubus Blues</a></div><div class="tab-line"><a href="038%20succubus%20blues/paroles-fr.html">Paroles</a> <span class="sep">|</span> <a href="038%20succubus%20blues/paroles-en.html">Lyrics</a> <span class="sep">|</span> <a href="038%20succubus%20blues/paroles-es.html">Letra</a></div></div></div></div>
+  </div>
 </div>
 
-<footer>
-  <a href="https://worldoftransmission.com" target="_blank">🌐 worldoftransmission.com</a>
-  &nbsp;·&nbsp; © 2027 WoT – World of Transmission · Damon &amp; Betty Blue
-  &nbsp;·&nbsp; Tous droits réservés
+<footer style="padding:0;border:0">
+<div style="background:#121212;color:#e6dfcf;border-top:2px solid #b8962e;padding:36px 20px 24px;font-family:Georgia,serif;font-size:17px;line-height:1.4;letter-spacing:0;text-align:left">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:28px 48px;max-width:1100px;margin:0 auto">
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎵 L’univers musical</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.com</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/">🇫🇷 Accueil en français</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-en/">🇬🇧 Home in English</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-es/">🇪🇸 Inicio en español</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎓 Transmission</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.org</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/">🗣️ Langues et tablatures, vol. 1 · 2026</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/2027-janvier-juin/">🎸 Langues et tablatures, vol. 2 · 2027</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/textes-1-archives-trefle-minotaure/">📜 Textes des chansons, archives</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">❤️ Damon &amp; Betty Blue ♠️</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">Nous suivre · Follow us · Síguenos</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.youtube.com/@bettybluedamon">▶️ YouTube @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.tiktok.com/@bettybluedamon">🎬 TikTok @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.facebook.com/trefleminotaure">📘 Facebook</a>
+</div>
+</div>
+<p style="text-align:center;margin:30px 0 0;padding-top:18px;border-top:1px solid #3a2a10;color:#b8a880;font-size:15px">Une chanson. Trois langues. Une infinité de passerelles.<br>© 2026–2027 WoT – World of Transmission · Damon &amp; Betty Blue · Tous droits réservés</p>
+</div>
 </footer>
 
 <script>
@@ -355,6 +448,14 @@ function buildCard(s) {
           <div class="card-links" onclick="event.stopPropagation()">
             ${linkChanter}
             ${linkPed}
+          </div>
+          <div class="tab-line" onclick="event.stopPropagation()">
+            <span class="tab-label">📜</span>
+            <a href="${d}paroles-fr.html">Paroles</a>
+            <span class="sep">|</span>
+            <a href="${d}paroles-en.html">Lyrics</a>
+            <span class="sep">|</span>
+            <a href="${d}paroles-es.html">Letra</a>
           </div>
           <div class="tab-line" onclick="event.stopPropagation()">
             <span class="tab-label">🎸</span>
