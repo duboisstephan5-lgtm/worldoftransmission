@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Textes n° 2 · 2027 : nouvelles chansons trilingues | Damon &amp; Betty Blue</title>
+<meta name="description" content="Les nouvelles chansons de Damon &amp; Betty Blue en 2027 : paroles complètes en français, anglais et espagnol, et vidéos à sous-titres trilingues.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #b8962e;
+    --gold-light: #d4b87a;
+    --dark: #0e0a04;
+    --dark2: #1a1008;
+    --dark3: #2a1810;
+    --parchment: #f5ecd7;
+    --parchment2: #ecdfc0;
+    --text: #2a1f10;
+    --muted: #8a7a55;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--dark);
+    color: var(--parchment);
+    font-family: "Cormorant Garamond", serif;
+    min-height: 100vh;
+  }
+
+  .hero {
+    background: linear-gradient(160deg, #0e0a04 0%, #1a0e06 50%, #0a0812 100%);
+    border-bottom: 1px solid #3a2a10;
+    padding: 60px 24px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(184,150,46,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-clover {
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 16px;
+    filter: drop-shadow(0 0 12px rgba(184,150,46,0.4));
+  }
+  .hero-title {
+    font-family: "IM Fell English", serif;
+    font-size: clamp(2rem, 6vw, 3.4rem);
+    color: #e8d5a0;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.8);
+  }
+  .seasons { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; padding: 0 20px 8px; }
+  .season { display:flex; flex-direction:column; align-items:center; padding:10px 22px; border:1px solid rgba(184,150,46,0.45); border-radius:8px; color:#cfc6b0; text-decoration:none; font-family:'Cinzel',serif; letter-spacing:.06em; transition:all .2s; }
+  .season small { font-family:'Cormorant Garamond',serif; font-size:.85rem; opacity:.75; letter-spacing:0; }
+  .season:hover { border-color: var(--gold); color: var(--gold); }
+  .season.active { background: rgba(184,150,46,0.15); border-color: var(--gold); color: var(--gold); }
+  .hero-dot { color: var(--gold); font-style: normal; }
+  .hero-sym { font-size: 0.6em; vertical-align: middle; filter: drop-shadow(0 0 10px rgba(184,150,46,0.45)); }
+  .hero-sub {
+    font-family: "Cinzel", serif;
+    font-size: clamp(0.65rem, 2vw, 0.85rem);
+    color: var(--gold);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-top: 10px;
+  }
+  .hero-wot { font-family:'Cinzel',serif; color: var(--gold); letter-spacing:.45em; font-size:.95rem; margin:0 0 6px; opacity:.9; }
+  .motto { max-width: 760px; margin: 18px auto 6px; padding: 0 20px; text-align:center; }
+  .motto p { margin: 4px 0; font-family:'Cormorant Garamond',serif; font-size: 1.12rem; line-height:1.45; }
+  .motto .fr { color:#efe6d0; font-weight:600; }
+  .motto .en { color: var(--gold); font-style: italic; }
+  .motto .es { color:#d9895a; font-style: italic; }
+  .motto hr { border:0; border-top:1px solid rgba(184,150,46,0.35); width:60%; margin:14px auto; }
+  .motto .tr-title { font-family:'Cinzel',serif; letter-spacing:.12em; color:#efe6d0; font-size:1.05rem; margin-bottom:6px; }
+  .motto .tagline { color:#cfc6b0; font-size:1.02rem; }
+  .motto .tagline span { opacity:.8; }
+  @media (max-width: 600px) { .motto p { font-size: 1rem; } }
+  .hero-desc {
+    font-style: italic;
+    color: #b8a880;
+    font-size: 1rem;
+    margin-top: 16px;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+  }
+
+  .filters {
+    background: var(--dark2);
+    border-bottom: 1px solid #2a1e0a;
+    padding: 14px 24px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .f-label {
+    font-family: "Cinzel", serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-right: 4px;
+  }
+  .fbtn {
+    font-family: "Cinzel", serif;
+    font-size: 0.7rem;
+    padding: 5px 14px;
+    border-radius: 20px;
+    border: 1px solid #3a2a10;
+    background: transparent;
+    color: var(--gold-light);
+    cursor: pointer;
+    letter-spacing: 0.08em;
+    transition: all 0.18s;
+  }
+  .fbtn:hover, .fbtn.on { background: var(--gold); color: #fff; border-color: var(--gold); }
+  .search-wrap { flex: 1; max-width: 260px; }
+  .search-wrap input {
+    width: 100%;
+    background: #1a1208;
+    border: 1px solid #3a2a10;
+    border-radius: 20px;
+    color: var(--parchment);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.9rem;
+    padding: 5px 14px;
+    outline: none;
+  }
+  .search-wrap input::placeholder { color: #5a4a30; }
+  .search-wrap input:focus { border-color: var(--gold); }
+
+  .catalogue { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+  .cat-header {
+    font-family: "Cinzel", serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #2a1e0a;
+  }
+  #count { color: var(--gold); }
+
+  .card {
+    background: linear-gradient(135deg, #1a1208 0%, #150e06 100%);
+    border: 1px solid #2a1e0a;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .card { cursor: pointer; }
+  .card:hover { border-color: #4a3418; box-shadow: 0 4px 24px rgba(0,0,0,0.5), 0 0 0 1px rgba(184,150,46,0.1); }
+  .card-inner { display: grid; grid-template-columns: 64px 1fr auto; gap: 0; align-items: stretch; }
+  .card-num {
+    background: var(--dark3);
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Cinzel", serif; font-size: 1rem; color: var(--gold);
+    border-right: 1px solid #2a1e0a; padding: 20px 0; letter-spacing: 0.05em;
+  }
+  .card-body { padding: 14px 20px; }
+  .card-titles { margin-bottom: 6px; }
+  .card-main-title { font-family: "IM Fell English", serif; font-size: 1.2rem; color: #e8d5a0; line-height: 1.2; }
+  .card-sub-titles { font-family: "Cinzel", serif; font-size: 0.65rem; color: var(--muted); letter-spacing: 0.1em; margin-top: 3px; }
+  .card-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .pill { font-family: "Cinzel", serif; font-size: 0.6rem; padding: 2px 8px; border-radius: 12px; letter-spacing: 0.06em; border: 1px solid; }
+  .pill-style { background: #1a1a2a; color: #8888cc; border-color: #2a2a4a; }
+  .pill-bpm { background: #1a2a1a; color: #88cc88; border-color: #2a4a2a; }
+  .pill-config { background: #2a1a2a; color: #cc88cc; border-color: #4a2a4a; }
+  .pill-album { background: #2a1a0a; color: var(--gold-light); border-color: #4a2a10; }
+  .pill-warn { background: #2a0808; color: #f0a0a0; border-color: #4a1010; }
+  .card-warn { font-style: italic; font-size: 0.88rem; color: #e0a8a8; line-height: 1.4; margin: -2px 0 10px; padding-left: 8px; border-left: 2px solid #6a1a1a; }
+  .card-warn-tr { display: block; font-size: 0.78rem; color: #a07878; margin-top: 2px; }
+  .card-links { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tab-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-family: "Cinzel", serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    color: var(--gold-light);
+  }
+  .tab-line .tab-label { color: var(--muted); }
+  .tab-line a { color: var(--gold-light); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+  .tab-line a:hover { color: #fff; }
+  .tab-line .sep { opacity: 0.4; }
+  .lbtn {
+    font-family: "Cinzel", serif; font-size: 0.62rem; padding: 5px 12px; border-radius: 4px;
+    text-decoration: none; letter-spacing: 0.08em; border: 1px solid; transition: all 0.18s;
+    display: inline-flex; align-items: center; gap: 5px;
+  }
+  .lbtn-chanter { background: #1a1a2a; color: #9090dd; border-color: #3a3a6a; }
+  .lbtn-chanter:hover { background: #3a3a8a; color: #fff; border-color: #6060cc; }
+  .lbtn-ped { background: #1a2a1a; color: #70aa70; border-color: #2a4a2a; }
+  .lbtn-ped:hover { background: #2a5a2a; color: #fff; border-color: #4a8a4a; }
+  .lbtn-tab { background: #2a1a0a; color: var(--gold-light); border-color: #4a2a10; }
+  .lbtn-tab:hover { background: #5a3010; color: #fff; border-color: var(--gold); }
+  .card-lang { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 16px; gap: 4px; border-left: 1px solid #2a1e0a; background: #120e06; }
+  .lang-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); opacity: 0.6; }
+  .lang-label { font-family: "Cinzel", serif; font-size: 0.55rem; color: var(--muted); letter-spacing: 0.1em; writing-mode: vertical-rl; transform: rotate(180deg); }
+
+  .empty { text-align: center; padding: 60px 20px; color: var(--muted); font-style: italic; font-size: 1.1rem; }
+
+  footer {
+    background: var(--dark2);
+    border-top: 1px solid #2a1e0a;
+    text-align: center;
+    padding: 20px;
+    font-family: "Cinzel", serif;
+    font-size: 0.65rem;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+  footer a { color: var(--gold); text-decoration: none; }
+
+  @media (max-width: 600px) {
+    .card-inner { grid-template-columns: 48px 1fr; }
+    .card-lang { display: none; }
+    .card-num { font-size: 0.8rem; }
+    .hero-title { font-size: 5.2vw; white-space: nowrap; }
+  }
+
+  /* En-tête bannière TRANSMISSION */
+  .seasons { padding-top: 16px; }
+  .hero { padding: 0 0 32px; background: #0e0a04; }
+  .hero::before { display: none; }
+  .banner { position: relative; max-width: 1280px; margin: 0 auto; }
+  .banner img { display: block; width: 100%; height: auto; }
+  .banner::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, transparent 80%, #0e0a04 100%), linear-gradient(90deg, #0e0a04 0%, transparent 7%, transparent 93%, #0e0a04 100%); }
+  .hero-head { position: relative; padding: 0 16px; }
+  .hero-over { font-family: "Cinzel", serif; color: #cfc6b0; font-size: clamp(.8rem, 2.4vw, 1.1rem); letter-spacing: .08em; display: block; }
+  .hero-title { font-family: "Cinzel", serif; font-weight: 600; white-space: normal; }
+  .hero-big { display: block; font-size: clamp(2rem, 8.6vw, 5rem); letter-spacing: .06em; line-height: 1.15; }
+  .hero-learn { font-family: "Cinzel", serif; color: var(--parchment); font-size: clamp(.85rem, 2.3vw, 1.15rem); line-height: 1.7; margin-top: 8px; }
+  .hero-learn span { display: inline-block; margin: 0 12px; }
+  .hero-com { margin-top: 18px; font-size: 1.05rem; }
+  .hero-com a { color: var(--gold-light); }
+
+  /* Menu commun avec worldoftransmission.com */
+  .site-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 36px; padding: 16px 20px; background: #121212; border-bottom: 1px solid #3a2a10; }
+  .site-name { font-family: "Cinzel", serif; font-weight: 700; font-size: 1.15rem; color: var(--gold-light); text-decoration: none; }
+  .site-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 20px; }
+  .site-menu a { color: #e6dfcf; text-decoration: none; font-size: 1.08rem; padding: 7px 0; border-bottom: 2px solid transparent; }
+  .site-menu a:hover { color: var(--gold-light); }
+  .site-menu a[aria-current] { color: var(--gold-light); border-color: var(--gold); }
+  @media (max-width: 600px) { .site-top { padding: 12px 10px; } .site-menu { display: grid; grid-template-columns: auto auto; gap: 0 26px; justify-content: center; } }
+
+  /* Rubriques */
+  .rubriques { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 56px; padding: 22px 12px 20px; }
+  .rubrique { text-align: center; }
+  .rub-title { font-family: "Cinzel", serif; color: #e8d5a0; font-size: 1rem; margin-bottom: 10px; }
+  .rubriques .seasons { padding: 0; }
+  .season.soon { opacity: .75; border-style: dashed; }
+
+  .a-head { text-align: center; padding: 44px 20px 30px; border-bottom: 1px solid #3a2a10; }
+  .a-head h1 { font-family: "Cinzel", serif; font-weight: 600; color: #e8d5a0; font-size: clamp(1.8rem, 6vw, 3.2rem); line-height: 1.2; }
+  .a-head p { max-width: 680px; margin: 12px auto 0; font-size: 1.15rem; line-height: 1.5; }
+  .a-head .tr { color: #b8a880; font-style: italic; font-size: 1.05rem; }
+  .jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; padding: 16px 16px 0; font-size: 1.1rem; }
+  .jump a { color: var(--gold-light); padding: 5px 0; }
+  .a-search { display: block; width: min(420px, calc(100% - 32px)); margin: 18px auto 0; padding: 11px 16px; font: inherit; font-size: 1.1rem; color: #f5ecd7; background: #1a1008; border: 1px solid #6a5426; border-radius: 6px; }
+  .a-main { max-width: 1160px; margin: 0 auto; padding: 8px 20px 60px; }
+  .a-main h2 { font-family: "Cinzel", serif; font-weight: 600; color: #e8d5a0; font-size: 1.45rem; margin: 44px 0 4px; scroll-margin-top: 16px; }
+  .a-main .intro { color: #b8a880; font-size: 1.08rem; margin-bottom: 18px; }
+  .vids { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 26px 22px; list-style: none; }
+  .vids img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #1a1008; border-radius: 4px; }
+  .vids h3 { font-weight: 600; font-size: 1.2rem; line-height: 1.25; margin: 9px 0 3px; }
+  .vids h3 a { color: #f5ecd7; text-decoration: none; }
+  .vids h3 a:hover, .vids h3 a:focus { text-decoration: underline; }
+  .vids p { font-size: 1.05rem; line-height: 1.45; color: #cfc6b0; }
+  .vids p a { color: var(--gold-light); }
+  .vids li { border-top: 1px solid #4a3818; padding-top: 14px; }
+  .vids h3 { font-size: 1.35rem; }
+  .vids .n { font-family: "Cinzel", serif; color: var(--gold); }
+  .vids .alt { font-style: italic; color: #b8a880; margin-bottom: 6px; }
+  .vids { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .vids .sens { color: #f0b8a8; }
+</style>
+<link rel="canonical" href="https://worldoftransmission.org/textes-2-2027/">
+</head>
+<body>
+<header class="site-top">
+  <a class="site-name" href="https://worldoftransmission.com/">❤️ WoT – World of Transmission ♠️</a>
+  <nav class="site-menu" aria-label="Menu principal">
+    <a href="https://worldoftransmission.com/">🌀 Accueil</a>
+    <a href="https://worldoftransmission.com/accueil/ia-ma-complice/">🤍 IA, ma complice</a>
+    <a href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+    <a href="../" aria-current="true">🍀 Transmission</a>
+    <a href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+    <a href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+    <a href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+    <a href="https://www.facebook.com/trefleminotaure">✉️ Contact</a>
+  </nav>
+</header>
+
+
+<div class="a-head">
+  <h1>Textes n° 2 · 2027<br>Nouvelles chansons</h1>
+  <p>Les nouvelles chansons de Damon &amp; Betty Blue : les textes à lire en trois langues, et bientôt les vidéos à sous-titres trilingues.</p>
+  <p class="tr">New songs, with lyrics in three languages. Trilingual videos coming soon. · Canciones nuevas, con letras en tres idiomas. Vídeos trilingües próximamente.</p>
+</div>
+<nav class="rubriques" aria-label="Rubriques">
+  <div class="rubrique"><p class="rub-title">🎓 Pédagogique · Learn · Aprender</p>
+    <div class="seasons">
+      <a class="season" href="../">N° 1 · 2026<small>juin–déc. · Jun–Dec · jun–dic</small></a>
+      <a class="season" href="../2027-janvier-juin/">N° 2 · 2027<small>janv.–juin · Jan–Jun · ene–jun</small></a>
+    </div>
+  </div>
+  <div class="rubrique"><p class="rub-title">📜 Textes · Lyrics · Letras</p>
+    <div class="seasons">
+      <a class="season" href="../textes-1-archives-trefle-minotaure/">N° 1 · Archives<small>Univers de Trèfle Minotaure</small></a>
+      <a class="season active" href="./" aria-current="page">N° 2 · 2027<small>nouvelles chansons trilingues</small></a>
+    </div>
+  </div>
+</nav>
+<input class="a-search" id="q" type="search" aria-label="Rechercher une chanson" placeholder="Rechercher · Search · Buscar">
+<main class="a-main">
+<section id="nouvelles">
+<h2>Chansons de 2027</h2>
+<p class="intro">5 chansons pour commencer. D’autres suivront au fil des mois.</p>
+<ul class="vids">
+<li data-t="034 le yin et le yang, l’ombre et la lumière yin and yang, the shadow and the light el yin y el yang, la sombra y la luz"><p class="n">034</p><h3><a href="../2027-janvier-juin/034%20Le%20yin%20et%20le%20yang/">Le yin et le yang, l’ombre et la lumière</a></h3>
+<p class="alt">Yin and Yang, the Shadow and the Light · El yin y el yang, la sombra y la luz</p>
+<p>🎬 Vidéo trilingue à venir<br><span class="sens">⚠️ Évoque l&#x27;amour entre une personne atteinte de schizophrénie et une personne atteinte de fibromyalgie : douleurs chroniques, souffrance psychologique et traumatismes du passé.</span><br>Paroles : <a href="../2027-janvier-juin/034%20Le%20yin%20et%20le%20yang/paroles-fr.html" aria-label="Le yin et le yang, l’ombre et la lumière, paroles en français">FR</a> · <a href="../2027-janvier-juin/034%20Le%20yin%20et%20le%20yang/paroles-en.html" aria-label="Yin and Yang, the Shadow and the Light, paroles en anglais">EN</a> · <a href="../2027-janvier-juin/034%20Le%20yin%20et%20le%20yang/paroles-es.html" aria-label="El yin y el yang, la sombra y la luz, paroles en espagnol">ES</a></p></li>
+<li data-t="035 le monde que nous leur laisserons the world we’ll leave behind el mundo que les dejaremos"><p class="n">035</p><h3><a href="../2027-janvier-juin/035%20Le%20monde%20que%20nous%20leur%20laisserons/">Le monde que nous leur laisserons</a></h3>
+<p class="alt">The World We’ll Leave Behind · El mundo que les dejaremos</p>
+<p>🎬 Vidéo trilingue à venir<br><span class="sens">⚠️ Évoque la guerre, la haine, le racisme et les blessures du passé.</span><br>Paroles : <a href="../2027-janvier-juin/035%20Le%20monde%20que%20nous%20leur%20laisserons/paroles-fr.html" aria-label="Le monde que nous leur laisserons, paroles en français">FR</a> · <a href="../2027-janvier-juin/035%20Le%20monde%20que%20nous%20leur%20laisserons/paroles-en.html" aria-label="The World We’ll Leave Behind, paroles en anglais">EN</a> · <a href="../2027-janvier-juin/035%20Le%20monde%20que%20nous%20leur%20laisserons/paroles-es.html" aria-label="El mundo que les dejaremos, paroles en espagnol">ES</a></p></li>
+<li data-t="036 quand la mémoire s&#x27;en mêle when memory meddles cuando la memoria se enreda"><p class="n">036</p><h3><a href="../2027-janvier-juin/036%20Quand%20la%20memoire%20s%27en%20mele/">Quand la mémoire s&#x27;en mêle</a></h3>
+<p class="alt">When Memory Meddles · Cuando la memoria se enreda</p>
+<p>🎬 Vidéo trilingue à venir<br><span class="sens">⚠️ Évoque la maladie d&#x27;Alzheimer, la perte de mémoire, la vieillesse et la confusion qu&#x27;elles entraînent dans un couple.</span><br>Paroles : <a href="../2027-janvier-juin/036%20Quand%20la%20memoire%20s%27en%20mele/paroles-fr.html" aria-label="Quand la mémoire s&#x27;en mêle, paroles en français">FR</a> · <a href="../2027-janvier-juin/036%20Quand%20la%20memoire%20s%27en%20mele/paroles-en.html" aria-label="When Memory Meddles, paroles en anglais">EN</a> · <a href="../2027-janvier-juin/036%20Quand%20la%20memoire%20s%27en%20mele/paroles-es.html" aria-label="Cuando la memoria se enreda, paroles en espagnol">ES</a></p></li>
+<li data-t="037 qui était la bête ? but who is the beast? ¿pero quién es la bestia?"><p class="n">037</p><h3><a href="../2027-janvier-juin/037%20Qui%20etait%20la_Bete/">Qui était la Bête ?</a></h3>
+<p class="alt">But Who Is the Beast? · ¿Pero quién es la Bestia?</p>
+<p>🎬 Vidéo trilingue à venir<br><span class="sens">⚠️ Évoque des disparitions et des morts d&#x27;enfants, la peur, la faim, la misère et l&#x27;injustice sociale.</span><br>Paroles : <a href="../2027-janvier-juin/037%20Qui%20etait%20la_Bete/paroles-fr.html" aria-label="Qui était la Bête ?, paroles en français">FR</a> · <a href="../2027-janvier-juin/037%20Qui%20etait%20la_Bete/paroles-en.html" aria-label="But Who Is the Beast?, paroles en anglais">EN</a> · <a href="../2027-janvier-juin/037%20Qui%20etait%20la_Bete/paroles-es.html" aria-label="¿Pero quién es la Bestia?, paroles en espagnol">ES</a></p></li>
+<li data-t="038 succubus blues el succubus blues the succubus blues"><p class="n">038</p><h3><a href="../2027-janvier-juin/038%20succubus%20blues/">Succubus Blues</a></h3>
+<p class="alt">The Succubus Blues · El Succubus Blues</p>
+<p>🎬 Vidéo trilingue à venir<br>Paroles : <a href="../2027-janvier-juin/038%20succubus%20blues/paroles-fr.html" aria-label="Succubus Blues, paroles en français">FR</a> · <a href="../2027-janvier-juin/038%20succubus%20blues/paroles-en.html" aria-label="The Succubus Blues, paroles en anglais">EN</a> · <a href="../2027-janvier-juin/038%20succubus%20blues/paroles-es.html" aria-label="El Succubus Blues, paroles en espagnol">ES</a></p></li>
+</ul>
+</section>
+<p id="none" hidden>Aucune chanson ne correspond à cette recherche.</p>
+</main>
+<footer style="padding:0;border:0">
+<div style="background:#121212;color:#e6dfcf;border-top:2px solid #b8962e;padding:36px 20px 24px;font-family:Georgia,serif;font-size:17px;line-height:1.4;letter-spacing:0;text-align:left">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:28px 48px;max-width:1100px;margin:0 auto">
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎵 L’univers musical</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.com</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/">🇫🇷 Accueil en français</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-en/">🇬🇧 Home in English</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/accueil/trefle-minotaure-es/">🇪🇸 Inicio en español</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/videos/">🎥 Vidéos</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/239-2/">📜 Blog</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">🎓 Transmission</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">worldoftransmission.org</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/">🗣️ Langues et tablatures, vol. 1 · 2026</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/2027-janvier-juin/">🎸 Langues et tablatures, vol. 2 · 2027</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.org/textes-1-archives-trefle-minotaure/">📜 Textes des chansons, archives</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/solidarite/">🤝 Solidarité</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://worldoftransmission.com/ressources-solidaires/">🫶 Ressources solidaires</a>
+</div>
+<div style="flex:1 1 230px;max-width:300px">
+<p style="margin:0;color:#e8d5a0;font-size:20px;font-weight:bold">❤️ Damon &amp; Betty Blue ♠️</p>
+<p style="margin:2px 0 8px;color:#b8a880;font-size:15px;font-style:italic">Nous suivre · Follow us · Síguenos</p>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.youtube.com/@bettybluedamon">▶️ YouTube @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.tiktok.com/@bettybluedamon">🎬 TikTok @bettybluedamon</a>
+<a style="color:#d4b87a;text-decoration:none;display:block;padding:6px 0" href="https://www.facebook.com/trefleminotaure">📘 Facebook</a>
+</div>
+</div>
+<p style="text-align:center;margin:30px 0 0;padding-top:18px;border-top:1px solid #3a2a10;color:#b8a880;font-size:15px">Une chanson. Trois langues. Une infinité de passerelles.<br>© 2026–2027 WoT – World of Transmission · Damon &amp; Betty Blue · Tous droits réservés</p>
+</div>
+</footer>
+<script>
+var n=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’]/g,"'")};
+document.getElementById('q').addEventListener('input',function(){
+  var v=n(this.value.trim()),any=false;
+  document.querySelectorAll('.a-main section').forEach(function(s){var k=0;s.querySelectorAll('li').forEach(function(l){var ok=n(l.dataset.t).indexOf(v)>-1;l.hidden=!ok;if(ok)k++});s.hidden=!k;if(k)any=true});
+  document.getElementById('none').hidden=any;
+});
+</script>
+</body>
+</html>
