@@ -319,13 +319,13 @@
 
 <div class="filters">
   <div class="search-wrap">
-    <input type="text" id="search" placeholder="Rechercher · Search · Buscar..." oninput="filterSearch(this.value)">
+    <input type="text" id="search" placeholder="Titre, n° · Title, no. · Título, n.º" aria-label="Rechercher · Search · Buscar" oninput="filterSearch(this.value)">
   </div>
 </div>
 
 <div class="catalogue">
   <div class="cat-header">
-    <span id="count">5</span> chanson(s) — catalogue mis à jour automatiquement
+    <span id="count">5</span> chanson(s) — N° 2 · 2027 &nbsp;|&nbsp; <a href="../" style="color:var(--gold)">35 chansons dans le N° 1 · 2026</a>
   </div>
   <div id="cards">
     <!-- Liste fixe lue par les moteurs de recherche ; remplacée à l'écran par catalogue.json -->
@@ -384,20 +384,27 @@
 */
 
 let catalogue = [];
+let autres = [];
 let searchQuery = '';
 
+// Sans accents ni majuscules ; les deux volumes se cherchent ensemble
+function norm(t) {
+  return String(t == null ? '' : t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").toLowerCase();
+}
+
 function filterSearch(q) {
-  searchQuery = q.toLowerCase();
+  searchQuery = norm(q).trim();
   render();
 }
 
 function matches(song) {
   if (searchQuery) {
-    const txt = [
+    const txt = norm([
+      song.id, song.dossier,
       (song.titre||{}).fr, (song.titre||{}).en, (song.titre||{}).es,
       song.style, song.album,
       ...(song.themes || [])
-    ].join(' ').toLowerCase();
+    ].join(' '));
     if (!txt.includes(searchQuery)) return false;
   }
   return true;
@@ -415,7 +422,7 @@ function esc(t) {
 }
 
 function buildCard(s) {
-  const d = encodeURI(s.dossier) + '/';
+  const d = encodeURI(s.dossier).replace(/'/g, '%27') + '/';
 
   const linkChanter = `<a class="lbtn lbtn-chanter" href="${d}chanter.html">📖 Chanter <span style="opacity:.6">/ Sing / Cantar</span></a>`;
   const linkPed = `<a class="lbtn lbtn-ped" href="${d}pedagogique.html">🎓 Pédagogique <span style="opacity:.6">/ Educational / Pedagógico</span></a>`;
@@ -475,7 +482,7 @@ function buildCard(s) {
 }
 
 function render() {
-  const filtered = catalogue.filter(matches);
+  const filtered = (searchQuery ? catalogue.concat(autres) : catalogue).filter(matches);
   document.getElementById('count').textContent = filtered.length;
   const container = document.getElementById('cards');
   if (catalogue.length === 0) {
@@ -492,6 +499,10 @@ fetch('catalogue.json')
   .then(data => {
     catalogue = data.chansons;
     render();
+    return fetch('../catalogue.json').then(r => r.json()).then(d2 => {
+      autres = d2.chansons.map(s => Object.assign({}, s, { dossier: '../' + s.dossier }));
+      if (searchQuery) render();
+    }).catch(e => console.error('Autre volume', e));
   })
   .catch((e) => {
     console.error(e);
