@@ -37,7 +37,8 @@
         "fr": "Évoque les attentats, le syndrome du survivant et les idées suicidaires.",
         "en": "Deals with terrorist attacks, survivor's syndrome and suicidal thoughts.",
         "es": "Evoca los atentados, el síndrome del superviviente y las ideas suicidas."
-      }
+      },
+      "video": "pdh-Osoj3rE"
     },
     {
       "id": "001",
@@ -68,7 +69,8 @@
         "fr": "Évoque la précarité, la vie à la rue, les jeunes en difficulté et la menace des prédateurs sexuels.",
         "en": "Deals with poverty, homelessness, young people in difficulty and the threat of sexual predators.",
         "es": "Evoca la precariedad, la vida en la calle, los jóvenes en dificultad y la amenaza de los depredadores sexuales."
-      }
+      },
+      "video": "IjCP-fqf0yc"
     },
     {
       "id": "002",
@@ -98,7 +100,8 @@
         "fr": "Aborde l'amour entre personnes LGBTQ+ et la répression qu'il subit.",
         "en": "Deals with LGBTQ+ love and the repression it faces.",
         "es": "Aborda el amor entre personas LGBTQ+ y la represión que sufre."
-      }
+      },
+      "video": "iJbx0iw4rW8"
     },
     {
       "id": "003",
@@ -128,7 +131,8 @@
         "fr": "Aborde l’inceste, les violences sexuelles sur les enfants, la violence conjugale et le suicide.",
         "en": "Deals with incest, child sexual abuse, domestic violence and suicide.",
         "es": "Aborda el incesto, la violencia sexual contra menores, la violencia conyugal y el suicidio."
-      }
+      },
+      "video": "h5wvTj_KXaE"
     },
     {
       "id": "004",
@@ -157,7 +161,8 @@
         "fr": "Aborde l’addiction, un amour destructeur, la douleur et la violence dans la relation, avec des paroles qui évoquent le sang et la mort.",
         "en": "Deals with addiction, a destructive love, pain and violence within the relationship, with lyrics that mention blood and death.",
         "es": "Aborda la adicción, un amor destructivo, el dolor y la violencia en la relación, con letras que evocan la sangre y la muerte."
-      }
+      },
+      "video": "-D0UAqhpMBY"
     },
     {
       "id": "005",
@@ -187,7 +192,8 @@
         "fr": "Évoque la guerre et l'appât du gain au détriment de la vie humaine.",
         "en": "Deals with war and greed at the expense of human life.",
         "es": "Evoca la guerra y la codicia en detrimento de la vida humana."
-      }
+      },
+      "video": "fMSO_iR41R8"
     },
     {
       "id": "006",
@@ -218,7 +224,8 @@
         "fr": "Évoque l'abandon d'un animal et l'euthanasie.",
         "en": "Deals with animal abandonment and euthanasia.",
         "es": "Evoca el abandono de un animal y la eutanasia."
-      }
+      },
+      "video": "5QF2Ha_FEuY"
     },
     {
       "id": "007",
@@ -244,7 +251,8 @@
         "nuit",
         "fragilité"
       ],
-      "sensible": false
+      "sensible": false,
+      "video": "guAAqJD25u0"
     },
     {
       "id": "008",
@@ -273,7 +281,8 @@
         "fr": "Aborde le harcèlement et la violence scolaire.",
         "en": "Deals with bullying and school violence.",
         "es": "Aborda el acoso y la violencia escolar."
-      }
+      },
+      "video": "ojOeJRlm6-4"
     },
     {
       "id": "009",
@@ -320,7 +329,8 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [],
-      "sensible": false
+      "sensible": false,
+      "video": "omiZuulkqI0"
     },
     {
       "id": "011",
@@ -341,7 +351,8 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [],
-      "sensible": false
+      "sensible": false,
+      "video": "ZQHp6wFmSzY"
     },
     {
       "id": "012",
@@ -362,7 +373,8 @@
       "album": "A COMPLETER",
       "config": "A COMPLETER",
       "themes": [],
-      "sensible": false
+      "sensible": false,
+      "video": "nxt_7JgO7Pw"
     },
     {
       "id": "013",
@@ -390,7 +402,8 @@
         "fr": "Évoque les feux de forêt et leurs conséquences dévastatrices.",
         "en": "Deals with forest fires and their devastating consequences.",
         "es": "Evoca los incendios forestales y sus consecuencias devastadoras."
-      }
+      },
+      "video": "xVR45Xsmjck"
     },
     {
       "id": "014",
@@ -419,7 +432,8 @@
         "fr": "Aborde les conflits entre générations.",
         "en": "Deals with conflict between generations.",
         "es": "Aborda los conflictos entre generaciones."
-      }
+      },
+      "video": "tJMJUDRrrUE"
     },
     {
       "id": "015",
@@ -448,7 +462,8 @@
         "fr": "Évoque la guerre en Ukraine.",
         "en": "Deals with the war in Ukraine.",
         "es": "Evoca la guerra en Ucrania."
-      }
+      },
+      "video": "7uSBUFzGO9A"
     },
     {
       "id": "016",
@@ -481,7 +496,8 @@
         "fr": "Évoque l'exclusion, la vie à la rue, la précarité et l'erreur judiciaire.",
         "en": "Deals with exclusion, homelessness, poverty and miscarriage of justice.",
         "es": "Evoca la exclusión, la vida en la calle, la precariedad y el error judicial."
-      }
+      },
+      "video": "76MjsHVs4tw"
     },
     {
       "id": "017",
@@ -514,7 +530,8 @@
         "fr": "Évoque Daech, la condition des femmes afghanes et la privation de leur droit à l'école.",
         "en": "Deals with ISIS, the plight of Afghan women and the denial of their right to education.",
         "es": "Evoca el Estado Islámico, la situación de las mujeres afganas y la privación de su derecho a la escuela."
-      }
+      },
+      "video": "U2Tn7Ek4-kc"
     },
     {
       "id": "018",
@@ -539,7 +556,8 @@
         "migration",
         "séparation familiale"
       ],
-      "sensible": false
+      "sensible": false,
+      "video": "gQ0OsbdyHMc"
     },
     {
       "id": "019",
@@ -564,7 +582,8 @@
         "système de santé"
       ],
       "sensible": false,
-      "humour_noir": true
+      "humour_noir": true,
+      "video": "ya2vDuVdGm8"
     },
     {
       "id": "020",
@@ -591,7 +610,8 @@
         "fr": "Aborde l'exclusion, le harcèlement et les violences policières.",
         "en": "Deals with exclusion, harassment and police violence.",
         "es": "Aborda la exclusión, el acoso y la violencia policial."
-      }
+      },
+      "video": "WnIdeU0ZKFY"
     },
     {
       "id": "020bis",
@@ -657,7 +677,8 @@
         "fr": "Évoque les attentats, le syndrome du survivant et les cicatrices qu'ils laissent pour la vie.",
         "en": "Deals with terrorist attacks, survivor's syndrome and the lifelong scars they leave.",
         "es": "Evoca los atentados, el síndrome del superviviente y las cicatrices que dejan para toda la vida."
-      }
+      },
+      "video": "SU7kYNPcpuc"
     },
     {
       "id": "022",
@@ -690,7 +711,8 @@
         "fr": "Évoque la précarité et la vie à la rue, sur le ton de l'humour noir.",
         "en": "Deals with poverty and homelessness, with dark humour.",
         "es": "Evoca la precariedad y la vida en la calle, con humor negro."
-      }
+      },
+      "video": "BFxa0YuYXfk"
     },
     {
       "id": "023",
@@ -723,7 +745,8 @@
         "fr": "Aborde la drogue, les cartels et la violence des gangs.",
         "en": "Deals with drugs, cartels and gang violence.",
         "es": "Aborda la droga, los cárteles y la violencia de las pandillas."
-      }
+      },
+      "video": "3rt-btRZu1Y"
     },
     {
       "id": "024",
@@ -756,7 +779,8 @@
         "fr": "Évoque les attentats, le syndrome du survivant et l'oubli des victimes.",
         "en": "Deals with terrorist attacks, survivor's syndrome and the forgotten victims.",
         "es": "Evoca los atentados, el síndrome del superviviente y el olvido de las víctimas."
-      }
+      },
+      "video": "tkKueP1P8Xw"
     },
     {
       "id": "025",
@@ -782,7 +806,8 @@
         "nuit",
         "société"
       ],
-      "sensible": false
+      "sensible": false,
+      "video": "EdgBH3az0ro"
     },
     {
       "id": "026",
@@ -808,7 +833,8 @@
         "moqueries",
         "silence"
       ],
-      "sensible": false
+      "sensible": false,
+      "video": "fxrO1qDFr4s"
     },
     {
       "id": "027",
@@ -835,7 +861,8 @@
         "écriture braille",
         "musique"
       ],
-      "sensible": false
+      "sensible": false,
+      "video": "cDCAt_-NO70"
     },
     {
       "id": "028",
@@ -862,7 +889,8 @@
         "concert live",
         "public"
       ],
-      "sensible": false
+      "sensible": false,
+      "video": "Db7Xjf7qQDk"
     },
     {
       "id": "029",
@@ -922,7 +950,8 @@
         "fr": "Évoque la précarité, l'exclusion sociale, les inégalités, la guerre, la détresse humaine et les difficultés d'accès aux soins.",
         "en": "Deals with poverty, social exclusion, inequality, war, human distress and difficult access to healthcare.",
         "es": "Evoca la precariedad, la exclusión social, las desigualdades, la guerra, la angustia humana y las dificultades de acceso a la atención médica."
-      }
+      },
+      "video": "_-zt6c9XFkM"
     },
     {
       "id": "031",
@@ -955,7 +984,8 @@
         "fr": "Aborde les addictions, la consommation de drogues et d'alcool, la souffrance personnelle, les comportements autodestructeurs et la mort prématurée.",
         "en": "Deals with addiction, drug and alcohol use, personal suffering, self-destructive behaviour and premature death.",
         "es": "Aborda las adicciones, el consumo de drogas y alcohol, el sufrimiento personal, las conductas autodestructivas y la muerte prematura."
-      }
+      },
+      "video": "1L5K0R5IQZo"
     },
     {
       "id": "032",
@@ -988,7 +1018,8 @@
         "fr": "Aborde la guerre, les bombardements, les violences urbaines, la mort de civils, la souffrance des enfants et les inégalités sociales.",
         "en": "Deals with war, bombings, urban violence, civilian deaths, children's suffering and social inequality.",
         "es": "Aborda la guerra, los bombardeos, la violencia urbana, la muerte de civiles, el sufrimiento de los niños y las desigualdades sociales."
-      }
+      },
+      "video": "qUxhkNqhSFA"
     },
     {
       "id": "033",
@@ -1021,7 +1052,8 @@
         "fr": "Évoque le vol par effraction, la faim, la pauvreté, la précarité et l'exclusion sociale, sous l'angle de la détresse humaine.",
         "en": "Deals with burglary, hunger, poverty, precariousness and social exclusion, through the lens of human distress.",
         "es": "Evoca el robo con allanamiento, el hambre, la pobreza, la precariedad y la exclusión social, desde la perspectiva de la angustia humana."
-      }
+      },
+      "video": "twNUblfiJLM"
     }
   ]
 }
