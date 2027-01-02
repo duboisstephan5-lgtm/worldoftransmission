@@ -125,9 +125,9 @@
       ],
       "sensible": true,
       "avertissement": {
-        "fr": "Aborde l'inceste, la violence conjugale et les idées suicidaires.",
-        "en": "Deals with incest, domestic violence and suicidal thoughts.",
-        "es": "Aborda el incesto, la violencia conyugal y las ideas suicidas."
+        "fr": "Aborde l’inceste, les violences sexuelles sur les enfants, la violence conjugale et le suicide.",
+        "en": "Deals with incest, child sexual abuse, domestic violence and suicide.",
+        "es": "Aborda el incesto, la violencia sexual contra menores, la violencia conyugal y el suicidio."
       }
     },
     {
@@ -154,9 +154,9 @@
       ],
       "sensible": true,
       "avertissement": {
-        "fr": "Aborde l'addiction et un amour dévastateur.",
-        "en": "Deals with addiction and a devastating love.",
-        "es": "Aborda la adicción y un amor devastador."
+        "fr": "Aborde l’addiction, un amour destructeur, la douleur et la violence dans la relation, avec des paroles qui évoquent le sang et la mort.",
+        "en": "Deals with addiction, a destructive love, pain and violence within the relationship, with lyrics that mention blood and death.",
+        "es": "Aborda la adicción, un amor destructivo, el dolor y la violencia en la relación, con letras que evocan la sangre y la muerte."
       }
     },
     {
